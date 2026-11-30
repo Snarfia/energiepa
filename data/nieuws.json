@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-30T03:24:49.667Z",
+  "updatedAt": "2026-11-30T15:21:23.293Z",
   "items": [
+    {
+      "id": "eu-389742b8878a",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
+      "description": "The European Commission has approved a €5.5 billion Finnish tax credit scheme to support clean industrial investments in line with the objectives of the Clean Industrial Deal.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
+      "publishedAt": "2026-11-29T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-67c21d43368a",
       "source": "acm",
@@ -97,17 +108,6 @@
       "title": "Tarievenbesluit Liander gas 2027",
       "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van gas van Liander N.V. vanaf 1 januari 2027.",
       "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-liander-gas-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-206da4223623",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit RENDO gas 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van gas van N.V. RENDO. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-rendo-gas-2027",
       "publishedAt": "2026-11-27T08:30:00.000Z",
       "language": "nl"
     },
@@ -343,17 +343,6 @@
       "language": "en"
     },
     {
-      "id": "eu-c40b4536743d",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Commission invites public to shape new carbon storage certification for buildings",
-      "description": "The Commission has launched a public consultation on a new methodology to certify biogenic carbon storage in buildings, closing 10 December 2026.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-invites-public-shape-new-carbon-storage-certification-buildings-2026-11-18_en",
-      "publishedAt": "2026-11-17T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-f74df790fd3a",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -557,21 +546,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-11-30T03:24:49.667Z",
+      "updatedAt": "2026-11-30T15:21:23.292Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 10,
-      "updatedAt": "2026-11-30T03:24:49.667Z",
+      "count": 9,
+      "updatedAt": "2026-11-30T15:21:23.293Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-11-30T03:24:49.667Z",
+      "updatedAt": "2026-11-30T15:21:23.293Z",
       "failedFeeds": []
     }
   }

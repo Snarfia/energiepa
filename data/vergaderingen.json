@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:24:50.732Z",
+  "updatedAt": "2026-11-30T15:21:24.208Z",
   "items": [
     {
       "id": "eu-d7a3b171ebd8",
@@ -145,6 +145,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-7593bd7b4a5d",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "EU-pakket Klimaatweerbaarheid",
+      "startAt": "2027-01-21T14:00:00+01:00",
+      "endAt": "2027-01-21T16:15:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Rondetafelgesprek",
+      "description": "vaste commissie voor Infrastructuur en Waterstaat",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07731",
+      "language": "nl"
+    },
+    {
       "id": "nl-288b608f9d3d",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -201,15 +214,15 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 14,
-      "updatedAt": "2026-11-30T03:24:50.732Z",
+      "count": 15,
+      "updatedAt": "2026-11-30T15:21:24.207Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 1,
-      "updatedAt": "2026-11-30T03:24:50.732Z",
+      "updatedAt": "2026-11-30T15:21:24.207Z",
       "error": "https://energy.ec.europa.eu/node/4/rss_en: HTTP 429"
     }
   }
