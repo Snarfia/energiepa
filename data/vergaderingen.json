@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:21:24.208Z",
+  "updatedAt": "2026-12-01T06:50:29.408Z",
   "items": [
     {
       "id": "eu-d7a3b171ebd8",
@@ -197,6 +197,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-aacdb55f1495",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Wet implementatie richtlijn duurzaamheidsrapportering",
+      "startAt": "2027-02-01T13:00:00+01:00",
+      "endAt": "2027-02-01T17:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Wetgevingsoverleg",
+      "description": "vaste commissie voor Financiën",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08962",
+      "language": "nl"
+    },
+    {
       "id": "nl-46a26e174111",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -214,16 +227,16 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 15,
-      "updatedAt": "2026-11-30T15:21:24.207Z",
+      "count": 16,
+      "updatedAt": "2026-12-01T06:50:29.408Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
-      "status": "fallback",
+      "status": "ok",
       "count": 1,
-      "updatedAt": "2026-11-30T15:21:24.207Z",
-      "error": "https://energy.ec.europa.eu/node/4/rss_en: HTTP 429"
+      "updatedAt": "2026-12-01T06:50:29.408Z",
+      "error": null
     }
   }
 }
