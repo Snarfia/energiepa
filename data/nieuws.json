@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-01T06:50:18.826Z",
+  "updatedAt": "2026-12-02T05:44:42.498Z",
   "items": [
+    {
+      "id": "acm-ce7856c5d2e0",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025",
+      "description": "De ACM publiceert de Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025. De monitor bevat informatie over individuele netbeheerders en de gehele sector.",
+      "url": "https://www.acm.nl/nl/publicaties/kwaliteitsmonitor-regionale-netbeheerders-en-tennet-2025",
+      "publishedAt": "2026-12-01T09:30:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-d9fd32b4c125",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Vergunningen elektriciteit en gas EP Commodities komen op naam van TTEP Energy",
+      "description": "Energievergunningen EP Commodities B.V. voor het leveren van elektriciteit en gas aan kleinverbruikers komen op naam van TTEP Energy B.V.",
+      "url": "https://www.acm.nl/nl/publicaties/vergunningen-elektriciteit-en-gas-ep-commodities-komen-op-naam-van-ttep-energy",
+      "publishedAt": "2026-12-01T09:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-25e9b07179b9",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "EIB provides EnBW with up to €1 billion in financing for SuedLink power line section",
+      "description": "EnBW is receiving a long-term loan of up to €1 billion from the European Investment Bank (EIB) to expand Germany’s electricity transmission grid.",
+      "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "eu-389742b8878a",
       "source": "eu",
@@ -86,28 +119,6 @@
       "title": "Tarievenbesluit Coteq gas 2027",
       "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van gas van Coteq Netbeheer B.V. vanaf 1 januari 2027.",
       "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-coteq-gas-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-dd52ba5d5c7b",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Enexis gas 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van gas van Enexis Netbeheer B.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-enexis-gas-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-a71d2018e59a",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Liander gas 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van gas van Liander N.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-liander-gas-2027",
       "publishedAt": "2026-11-27T08:30:00.000Z",
       "language": "nl"
     },
@@ -321,24 +332,13 @@
       "language": "en"
     },
     {
-      "id": "eu-b3f34e388b3c",
+      "id": "eu-c40b4536743d",
       "source": "eu",
       "sourceLabel": "EU Commissie",
       "feed": "Europese Commissie · klimaat",
-      "title": "OceanEye International Alliance gets bigger at COP31",
-      "description": "The OceanEye International Alliance for the Global Ocean Observing System (GOOS) gained further international support at COP31, with new countries and organisations joining the initiative and announcing commitments to strengthen global ocean observation.",
-      "url": "https://oceans-and-fisheries.ec.europa.eu/news/oceaneye-international-alliance-gets-bigger-cop31-2026-11-18_en",
-      "publishedAt": "2026-11-17T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-ae52cc56e52e",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "European Commission signs €25 million contribution agreement for the Fund for responding to Loss and Damage at COP31",
-      "description": "The European Commission announced today that it has signed a €25 million Contribution Agreement to the Fund for responding to Loss and Damage (FRLD) on the margins of COP31 in Antalya, Türkiye.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/european-commission-signs-eur25-million-contribution-agreement-fund-responding-loss-and-damage-cop31-2026-11-18_en",
+      "title": "Commission invites public to shape new carbon storage certification for buildings",
+      "description": "The Commission has launched a public consultation on a new methodology to certify biogenic carbon storage in buildings, closing 10 December 2026.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-invites-public-shape-new-carbon-storage-certification-buildings-2026-11-18_en",
       "publishedAt": "2026-11-17T23:00:00.000Z",
       "language": "en"
     },
@@ -546,21 +546,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-01T06:50:18.826Z",
+      "updatedAt": "2026-12-02T05:44:42.498Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-01T06:50:18.826Z",
+      "updatedAt": "2026-12-02T05:44:42.498Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-01T06:50:18.826Z",
+      "updatedAt": "2026-12-02T05:44:42.498Z",
       "failedFeeds": []
     }
   }

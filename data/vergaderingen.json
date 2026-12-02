@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:50:29.408Z",
+  "updatedAt": "2026-12-02T05:44:43.951Z",
   "items": [
     {
       "id": "eu-d7a3b171ebd8",
@@ -13,19 +13,6 @@
       "description": "This 2026 edition of the PCI Energy Days is dedicated to the practical implementation of Projects of Common Interest and of Projects of Mutual Interest.",
       "url": "https://energy.ec.europa.eu/events/7th-pci-energy-days-2026-12-01_en",
       "language": "en"
-    },
-    {
-      "id": "nl-03ac0ac9b807",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Petitie 'Voor een eerlijke internationale verdeling van klimaatverantwoordelijkheid' namens de Heer de Haan",
-      "startAt": "2026-12-01T13:15:00+01:00",
-      "endAt": "2026-12-01T13:30:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Petitie",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08538",
-      "language": "nl"
     },
     {
       "id": "nl-8affb5516c5b",
@@ -227,15 +214,15 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 16,
-      "updatedAt": "2026-12-01T06:50:29.408Z",
+      "count": 15,
+      "updatedAt": "2026-12-02T05:44:43.951Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-01T06:50:29.408Z",
+      "updatedAt": "2026-12-02T05:44:43.951Z",
       "error": null
     }
   }
