@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:44:43.951Z",
+  "updatedAt": "2026-12-03T07:08:34.330Z",
   "items": [
     {
       "id": "eu-d7a3b171ebd8",
@@ -208,21 +208,34 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05152",
       "language": "nl"
+    },
+    {
+      "id": "nl-d34b94b08480",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Energieraad (formeel)",
+      "startAt": "2027-03-10T13:00:00+01:00",
+      "endAt": "2027-03-10T16:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Commissiedebat",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
+      "language": "nl"
     }
   ],
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 15,
-      "updatedAt": "2026-12-02T05:44:43.951Z",
+      "count": 16,
+      "updatedAt": "2026-12-03T07:08:34.330Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
-      "status": "ok",
+      "status": "fallback",
       "count": 1,
-      "updatedAt": "2026-12-02T05:44:43.951Z",
+      "updatedAt": "2026-12-03T07:08:34.330Z",
       "error": null
     }
   }

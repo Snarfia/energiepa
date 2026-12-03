@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-02T05:44:42.498Z",
+  "updatedAt": "2026-12-03T07:08:33.101Z",
   "items": [
+    {
+      "id": "acm-f4e331a57d86",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Intrekking leveringsvergunning Coöperatie NLD op eigen verzoek",
+      "description": "De ACM heeft de leveringsvergunning van Coöperatie NLD voor het leveren van elektriciteit en gas aan eindafnemers met een kleine aansluiting ingetrokken op 20 november 2026.",
+      "url": "https://www.acm.nl/nl/publicaties/intrekking-leveringsvergunning-cooperatie-nld-op-eigen-verzoek",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-a6baae3b029c",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
+      "description": "The European Commission welcomes the provisional political agreement reached by the European Parliament and the Council of the EU on a revised framework for cross-border energy infrastructure planning and development under the EU regulation on Trans-European…",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-c76ede61f67c",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission sets out EU path to develop fusion energy",
+      "description": "The European Commission presented today the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-1ff349faa900",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission proposes revision to future-proof Europe's energy system",
+      "description": "The European Commission presented today proposals to strengthen the European Union's energy security across gas, electricity and liquid fuels.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2596",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-ca514ec6886b",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+      "description": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-6be1ab521ea9",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
+      "description": "Tomorrow, Commissioner for Energy and Housing Dan Jørgensen will carry out his country visit to Belgium to exchange on how to make energy and housing more affordable with federal, regional and local authorities and stakeholders.",
+      "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-3e2ffa7302e5",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "Commissioner Hoekstra and industry representatives look to boost heat pump affordability and unlock growth",
+      "description": "Commissioner for Climate, Net-Zero and Clean Growth, Wopke Hoekstra met with representatives of the European heat pump industry to explore ways to make heat pumps more affordable and expand their uptake.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-895dd547ed0b",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "5 things you should know about how climate policy can save you money",
+      "description": "5 things you should know about how climate policy can save you money",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-ce7856c5d2e0",
       "source": "acm",
@@ -31,6 +119,17 @@
       "title": "EIB provides EnBW with up to €1 billion in financing for SuedLink power line section",
       "description": "EnBW is receiving a long-term loan of up to €1 billion from the European Investment Bank (EIB) to expand Germany’s electricity transmission grid.",
       "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-12f4fc7d644e",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission launches Pan-European Investment Platform for Affordable and Sustainable Housing",
+      "description": "The European Commission today launched the Pan-European Investment Platform for Affordable and Sustainable Housing. It is a key initiative to unlock investment and accelerate the delivery of more affordable and sustainable homes, especially for low- and…",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
       "publishedAt": "2026-11-30T23:00:00.000Z",
       "language": "en"
     },
@@ -101,26 +200,15 @@
       "language": "nl"
     },
     {
-      "id": "acm-04c752c93cbc",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit elektriciteit Coteq 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van elektriciteit van Coteq Netbeheer B.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-elektriciteit-coteq-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-b5c6488d7581",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Coteq gas 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van gas van Coteq Netbeheer B.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-coteq-gas-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
+      "id": "eu-dff0eaea2543",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "EIB and UniCredit pledge up to €1.6bn in investments to support wind energy in Europe, starting with Fincantieri for projects in the offshore wind sector",
+      "description": "The EIB is providing a €100m counter-guarantee on UniCredit trade finance products, aimed at mobilising up to €1.6bn of investment across Europe’s wind energy supply chain.",
+      "url": "https://www.eib.org/en/press/all/2026-446-eib-and-unicredit-pledge-up-to-eur1-6bn-in-investments-to-support-wind-energy-in-europe-starting-with-fincantieri-for-projects-in-the-offshore-wind-sector",
+      "publishedAt": "2026-11-26T23:00:00.000Z",
+      "language": "en"
     },
     {
       "id": "eu-c9bce41a0ee1",
@@ -241,105 +329,6 @@
       "description": "Negotiations finalised to link EU and UK Emissions Trading Systems",
       "url": "https://climate.ec.europa.eu/news-other-reads/news/negotiations-finalised-link-eu-and-uk-emissions-trading-systems-2026-11-20_en",
       "publishedAt": "2026-11-19T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-6f520f2ed184",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "November infringements package: key decisions on energy",
-      "description": "In the list of November infringements, there is one energy-related letter of formal notice and one reasoned opinion.",
-      "url": "https://energy.ec.europa.eu/news/november-infringements-package-key-decisions-energy-2026-11-19_en",
-      "publishedAt": "2026-11-18T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-b910545c7b5e",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "EU spending on electricity support measures reached €12 billion, as reliance grows",
-      "description": "Secure electricity supply is key for European citizens and economy. As EU countries increasingly rely on support measures, cooperation and coordination between Member States on these measures is needed to deliver security of supply at the most affordable…",
-      "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
-      "publishedAt": "2026-11-18T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-f9403a09b39e",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Co-legislators agree on a targeted amendment to Methane Regulation to ensure supply security amid energy crisis",
-      "description": "This morning, the European Parliament and Council reached a provisional agreement on the amendment to the EU Methane Regulation to postpone by 2 years the application of certain requirements for natural gas, crude oil and coal importers and EU operators.",
-      "url": "https://energy.ec.europa.eu/news/co-legislators-agree-targeted-amendment-methane-regulation-ensure-supply-security-amid-energy-crisis-2026-11-19_en",
-      "publishedAt": "2026-11-18T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-efdb4549879a",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "COP31: EU joins ‘Global SF6 Pledge’ to fight world’s most potent greenhouse gas",
-      "description": "Today, at COP31 in Antalya, the European Union joined the Global SF6 Pledge, an initiative launched by Germany to reduce global emissions from Sulphur Hexafluoride (SF6) in the power sector.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/cop31-eu-joins-global-sf6-pledge-fight-worlds-most-potent-greenhouse-gas-2026-11-19_en",
-      "publishedAt": "2026-11-18T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-849db54a36a2",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "COP31: EU submits second Biennial Transparency Report under Paris Agreement, and calls on others to follow",
-      "description": "The European Union (EU) today published its second Biennial Transparency Report (BTR2) under the Paris Agreement.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/cop31-eu-submits-second-biennial-transparency-report-under-paris-agreement-and-calls-others-follow-2026-11-19_en",
-      "publishedAt": "2026-11-18T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-0f88bf149732",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission welcomes political agreement on faster and simpler permitting for grids, clean energy projects",
-      "description": "The European Commission welcomes the provisional political agreement reached by the European Parliament and the Council on new rules to simplify and accelerate permitting procedures for grids and clean energy infrastructure.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2450",
-      "publishedAt": "2026-11-17T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-e734c86ad2d6",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commissioner Jørgensen in Poland to discuss energy and housing priorities",
-      "description": "From tomorrow until Monday, Commissioner for Energy and Housing Dan Jørgensen will be in Warsaw and Gdańsk, Poland, to discuss with Polish decision makers and stakeholders about two key priorities for European citizens: affordable, secure and clean energy,…",
-      "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-poland-discuss-energy-and-housing-priorities-2026-11-18_en",
-      "publishedAt": "2026-11-17T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-54b8df5a5920",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "EU endorses Global Electrification Pledge at COP31",
-      "description": "The European Union has endorsed the 35-by-35 Global Electrification Pledge at the UN Climate Change Conference COP31 in Antalya, Türkiye.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2465",
-      "publishedAt": "2026-11-17T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-c40b4536743d",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Commission invites public to shape new carbon storage certification for buildings",
-      "description": "The Commission has launched a public consultation on a new methodology to certify biogenic carbon storage in buildings, closing 10 December 2026.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-invites-public-shape-new-carbon-storage-certification-buildings-2026-11-18_en",
-      "publishedAt": "2026-11-17T23:00:00.000Z",
       "language": "en"
     },
     {
@@ -546,21 +535,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-02T05:44:42.498Z",
+      "updatedAt": "2026-12-03T07:08:33.101Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 9,
-      "updatedAt": "2026-12-02T05:44:42.498Z",
+      "count": 8,
+      "updatedAt": "2026-12-03T07:08:33.101Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-02T05:44:42.498Z",
+      "updatedAt": "2026-12-03T07:08:33.101Z",
       "failedFeeds": []
     }
   }
