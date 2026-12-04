@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:08:33.101Z",
+  "updatedAt": "2026-12-04T06:49:45.750Z",
   "items": [
     {
       "id": "acm-f4e331a57d86",
@@ -46,17 +46,6 @@
       "language": "en"
     },
     {
-      "id": "eu-ca514ec6886b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
-      "description": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "eu-6be1ab521ea9",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -64,6 +53,17 @@
       "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
       "description": "Tomorrow, Commissioner for Energy and Housing Dan Jørgensen will carry out his country visit to Belgium to exchange on how to make energy and housing more affordable with federal, regional and local authorities and stakeholders.",
       "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-ca514ec6886b",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+      "description": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -86,6 +86,17 @@
       "title": "5 things you should know about how climate policy can save you money",
       "description": "5 things you should know about how climate policy can save you money",
       "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-b8b4f6b83702",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "Innovation Fund awards €543 million to almost 50 heat and hydrogen projects",
+      "description": "A total of 49 projects have signed grant agreements worth €543 million following the Innovation Fund 2025 Heat and Hydrogen Auctions launched in December 2025.",
+      "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -321,17 +332,6 @@
       "language": "en"
     },
     {
-      "id": "eu-a95029db0c20",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Negotiations finalised to link EU and UK Emissions Trading Systems",
-      "description": "Negotiations finalised to link EU and UK Emissions Trading Systems",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/negotiations-finalised-link-eu-and-uk-emissions-trading-systems-2026-11-20_en",
-      "publishedAt": "2026-11-19T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-f74df790fd3a",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -535,21 +535,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-03T07:08:33.101Z",
+      "updatedAt": "2026-12-04T06:49:45.749Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-03T07:08:33.101Z",
+      "updatedAt": "2026-12-04T06:49:45.750Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-03T07:08:33.101Z",
+      "updatedAt": "2026-12-04T06:49:45.750Z",
       "failedFeeds": []
     }
   }
