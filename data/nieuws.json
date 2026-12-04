@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-04T06:49:45.750Z",
+  "updatedAt": "2026-12-04T16:57:11.784Z",
   "items": [
+    {
+      "id": "acm-31c25eca203c",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Reactie ACM op uitspraak Hoge Raad over het aanpassen van tarieven variabele energiecontracten van Vattenfall",
+      "description": "De rechtszaak over het aanpassen van tarieven van variabele energiecontracten van Vattenfall moet opnieuw behandeld worden door het Gerechtshof.",
+      "url": "https://www.acm.nl/nl/publicaties/reactie-acm-op-uitspraak-hoge-raad-over-het-aanpassen-van-tarieven-variabele-energiecontracten-van-vattenfall",
+      "publishedAt": "2026-12-04T12:05:42.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-c39a3e66c9e8",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tarievenbesluit warmte 2027",
+      "description": "De ACM stelt voor 2027 de wettelijke maximumtarieven voor warmte vast.",
+      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-35013a29cbf5",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "ACM stelt maximumtarieven warmte 2027 vast",
+      "description": "Een gemiddeld huishouden met een aansluiting op een warmtenet en een verbruik van 25 GJ betaalt in 2027 maximaal €2.386 voor de levering van warmte.",
+      "url": "https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "language": "nl"
+    },
     {
       "id": "acm-f4e331a57d86",
       "source": "acm",
@@ -79,17 +112,6 @@
       "language": "en"
     },
     {
-      "id": "eu-895dd547ed0b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "5 things you should know about how climate policy can save you money",
-      "description": "5 things you should know about how climate policy can save you money",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "eu-b8b4f6b83702",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -97,6 +119,17 @@
       "title": "Innovation Fund awards €543 million to almost 50 heat and hydrogen projects",
       "description": "A total of 49 projects have signed grant agreements worth €543 million following the Innovation Fund 2025 Heat and Hydrogen Auctions launched in December 2025.",
       "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-895dd547ed0b",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "5 things you should know about how climate policy can save you money",
+      "description": "5 things you should know about how climate policy can save you money",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -154,61 +187,6 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
       "publishedAt": "2026-11-29T23:00:00.000Z",
       "language": "en"
-    },
-    {
-      "id": "acm-67c21d43368a",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Enexis elektriciteit 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van elektriciteit van Enexis Netbeheer B.V. (Enexis) vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-enexis-elektriciteit-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-78fc478b3163",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Liander elektriciteit 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van elektriciteit van Liander N.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-liander-elektriciteit-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-ba1e5b6d4bca",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit RENDO elektriciteit 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van elektriciteit van N.V. RENDO vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-rendo-elektriciteit-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-f881c4900be6",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Stedin elektriciteit 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van elektriciteit van Stedin Netbeheer B.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-stedin-elektriciteit-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-a484f2c3839c",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit Westland elektriciteit 2027",
-      "description": "Besluit van de ACM over de vaststelling van de maximale tarieven voor de distributie en het aansluiten van elektriciteit van Westland Infra Netbeheer B.V. vanaf 1 januari 2027.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-westland-elektriciteit-2027",
-      "publishedAt": "2026-11-27T08:30:00.000Z",
-      "language": "nl"
     },
     {
       "id": "eu-dff0eaea2543",
@@ -535,21 +513,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-04T06:49:45.749Z",
+      "updatedAt": "2026-12-04T16:57:11.784Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 8,
-      "updatedAt": "2026-12-04T06:49:45.750Z",
+      "count": 6,
+      "updatedAt": "2026-12-04T16:57:11.784Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-04T06:49:45.750Z",
+      "updatedAt": "2026-12-04T16:57:11.784Z",
       "failedFeeds": []
     }
   }

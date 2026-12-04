@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:49:46.775Z",
+  "updatedAt": "2026-12-04T16:57:12.981Z",
   "items": [
     {
       "id": "nl-b44b9ea971a1",
@@ -25,6 +25,19 @@
       "type": "Commissiedebat",
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04755",
+      "language": "nl"
+    },
+    {
+      "id": "nl-cec69cdaf5ca",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "(onder voorbehoud) Tweeminutendebat Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026 (CD 8/12)",
+      "startAt": "2026-12-09T10:15:00+01:00",
+      "endAt": "2026-12-09T10:40:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Plenair debat (tweeminutendebat)",
+      "description": "TK",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09195",
       "language": "nl"
     },
     {
@@ -197,16 +210,16 @@
       "language": "nl"
     },
     {
-      "id": "nl-d34b94b08480",
+      "id": "nl-ac77761b8749",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
-      "title": "Energieraad (formeel)",
-      "startAt": "2027-03-10T13:00:00+01:00",
-      "endAt": "2027-03-10T16:00:00+01:00",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-02-17T10:00:00+01:00",
+      "endAt": "2027-02-17T10:30:00+01:00",
       "location": "Tweede Kamer, Den Haag",
-      "type": "Commissiedebat",
+      "type": "Procedurevergadering",
       "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07979",
       "language": "nl"
     }
   ],
@@ -214,15 +227,15 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 15,
-      "updatedAt": "2026-12-04T06:49:46.774Z",
+      "count": 16,
+      "updatedAt": "2026-12-04T16:57:12.981Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-04T06:49:46.775Z",
+      "updatedAt": "2026-12-04T16:57:12.981Z",
       "error": null
     }
   }
