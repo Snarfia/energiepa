@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:38:41.868Z",
+  "updatedAt": "2026-12-05T20:25:37.694Z",
   "items": [
     {
       "id": "acm-31c25eca203c",
@@ -46,6 +46,17 @@
       "language": "nl"
     },
     {
+      "id": "eu-ca514ec6886b",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+      "description": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
       "id": "eu-a6baae3b029c",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -86,17 +97,6 @@
       "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
       "description": "Tomorrow, Commissioner for Energy and Housing Dan Jørgensen will carry out his country visit to Belgium to exchange on how to make energy and housing more affordable with federal, regional and local authorities and stakeholders.",
       "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-ca514ec6886b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
-      "description": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -513,21 +513,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-05T10:38:41.868Z",
+      "updatedAt": "2026-12-05T20:25:37.693Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-05T10:38:41.868Z",
+      "updatedAt": "2026-12-05T20:25:37.694Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-05T10:38:41.868Z",
+      "updatedAt": "2026-12-05T20:25:37.694Z",
       "failedFeeds": []
     }
   }
