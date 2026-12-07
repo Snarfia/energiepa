@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-07T03:25:58.265Z",
+  "updatedAt": "2026-12-07T15:11:46.137Z",
   "items": [
+    {
+      "id": "acm-0f0e88c9ceca",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "ACM neemt besluiten rendementstoezicht Wet collectieve warmte",
+      "description": "De Wet collectieve warmte treedt op 1 januari 2027 in werking. Daarom moet de ACM haar besluiten die zien op het rendementstoezicht aanpassen.",
+      "url": "https://www.acm.nl/nl/publicaties/acm-neemt-besluiten-rendementstoezicht-wet-collectieve-warmte",
+      "publishedAt": "2026-12-07T13:56:42.000Z",
+      "language": "nl"
+    },
     {
       "id": "acm-31c25eca203c",
       "source": "acm",
@@ -142,17 +153,6 @@
       "description": "De ACM publiceert de Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025. De monitor bevat informatie over individuele netbeheerders en de gehele sector.",
       "url": "https://www.acm.nl/nl/publicaties/kwaliteitsmonitor-regionale-netbeheerders-en-tennet-2025",
       "publishedAt": "2026-12-01T09:30:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-d9fd32b4c125",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Vergunningen elektriciteit en gas EP Commodities komen op naam van TTEP Energy",
-      "description": "Energievergunningen EP Commodities B.V. voor het leveren van elektriciteit en gas aan kleinverbruikers komen op naam van TTEP Energy B.V.",
-      "url": "https://www.acm.nl/nl/publicaties/vergunningen-elektriciteit-en-gas-ep-commodities-komen-op-naam-van-ttep-energy",
-      "publishedAt": "2026-12-01T09:00:00.000Z",
       "language": "nl"
     },
     {
@@ -431,6 +431,17 @@
       "language": "nl"
     },
     {
+      "id": "rijksoverheid-f5c136112341",
+      "source": "rijksoverheid",
+      "sourceLabel": "Rijksoverheid",
+      "feed": "Rijksoverheid · duurzame energie",
+      "title": "Tweerichtingscontracten stimuleren groene energie van eigen bodem",
+      "description": "Nederland wil investeren in meer duurzame energie om minder afhankelijk te worden van fossiele brandstoffen en onze uitstoot te verlagen. Maar de markt is veranderd en bedrijven vragen meer zekerheid om in Nederland te investeren in grootschalige,...",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/25/tweerichtingscontracten-stimuleren-groene-energie-van-eigen-bodem",
+      "publishedAt": "2026-06-25T12:45:00.000Z",
+      "language": "nl"
+    },
+    {
       "id": "rijksoverheid-83fc762173ff",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -495,17 +506,6 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/04/nog-voor-euro-3225-miljoen-aan-subsidie-beschikbaar-voor-verduurzaming-van-je-huis-in-2026",
       "publishedAt": "2026-06-04T06:18:00.000Z",
       "language": "nl"
-    },
-    {
-      "id": "rijksoverheid-aec579816650",
-      "source": "rijksoverheid",
-      "sourceLabel": "Rijksoverheid",
-      "feed": "Rijksoverheid · klimaatverandering",
-      "title": "Volgende stap om Nederland weerbaar te houden bij klimaatverandering",
-      "description": "Hevige buien, langere droogtes, meer hitte en een stijgende zeespiegel: richting de toekomst zal het klimaat verder veranderen, ook al worden alle klimaatdoelen gehaald. En dus verandert ook de strijd die Nederland al eeuwenlang voert met het...",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/05/29/volgende-stap-om-nederland-weerbaar-te-houden-bij-klimaatverandering",
-      "publishedAt": "2026-05-29T11:30:00.000Z",
-      "language": "nl"
     }
   ],
   "sources": {
@@ -513,21 +513,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-07T03:25:58.264Z",
+      "updatedAt": "2026-12-07T15:11:46.136Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-07T03:25:58.265Z",
+      "updatedAt": "2026-12-07T15:11:46.137Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-07T03:25:58.265Z",
+      "updatedAt": "2026-12-07T15:11:46.137Z",
       "failedFeeds": []
     }
   }
