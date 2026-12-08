@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-08T04:59:42.398Z",
+  "updatedAt": "2026-12-08T18:15:35.700Z",
   "items": [
-    {
-      "id": "nl-b44b9ea971a1",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
-      "startAt": "2026-12-08T17:00:00+01:00",
-      "endAt": "2026-12-08T17:30:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Procedurevergadering",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04786",
-      "language": "nl"
-    },
     {
       "id": "nl-f685c17ab5bc",
       "source": "nl",
@@ -78,6 +65,19 @@
       "description": "The Energy Transition Expertise Centre (ENTEC2) is organising a workshop to discuss and present the study “The future EU energy system: System pathways to 2040/2050, disruptive technologies and trade-offs”.",
       "url": "https://energy.ec.europa.eu/events/entec2-workshop-future-eu-energy-system-2026-12-15_en",
       "language": "en"
+    },
+    {
+      "id": "nl-6b622c2659a2",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Petitie campagne 'Frituurvet, Recycle Het!' namens MVO op 15 december 2026",
+      "startAt": "2026-12-15T13:15:00+01:00",
+      "endAt": "2026-12-15T13:30:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Petitie",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09348",
+      "language": "nl"
     },
     {
       "id": "nl-f70d6f54796a",
@@ -208,21 +208,34 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05152",
       "language": "nl"
+    },
+    {
+      "id": "nl-d34b94b08480",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Energieraad (formeel)",
+      "startAt": "2027-03-10T13:00:00+01:00",
+      "endAt": "2027-03-10T16:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Commissiedebat",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
+      "language": "nl"
     }
   ],
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 15,
-      "updatedAt": "2026-12-08T04:59:42.398Z",
+      "count": 16,
+      "updatedAt": "2026-12-08T18:15:35.700Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-08T04:59:42.398Z",
+      "updatedAt": "2026-12-08T18:15:35.700Z",
       "error": null
     }
   }

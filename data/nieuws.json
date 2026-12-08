@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-08T04:59:41.239Z",
+  "updatedAt": "2026-12-08T18:15:34.535Z",
   "items": [
+    {
+      "id": "rijksoverheid-5635112295f5",
+      "source": "rijksoverheid",
+      "sourceLabel": "Rijksoverheid",
+      "feed": "Rijksoverheid · duurzame energie",
+      "title": "Vanaf 1 januari 2027: deel leveringen gas verduurzaamd",
+      "description": "Een deel van het fossiele aardgas dat Nederlandse huishoudens ontvangen, wordt vanaf 1 januari 2027 vervangen door duurzaam, groen gas. Dit maakt Nederland minder afhankelijk van geïmporteerd gas uit het buitenland en het verlaagt de CO2-uitstoot....",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/vanaf-1-januari-2027-deel-leveringen-gas-verduurzaamd",
+      "publishedAt": "2026-12-08T13:03:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-268100da3ac4",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+      "description": "Today, the European Commission has opened five new calls for proposals under the Innovation Fund, with a total budget of €5.2 billion in EU Emissions Trading System (EU ETS) revenues.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-0f0e88c9ceca",
       "source": "acm",
@@ -145,17 +167,6 @@
       "language": "en"
     },
     {
-      "id": "acm-ce7856c5d2e0",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025",
-      "description": "De ACM publiceert de Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025. De monitor bevat informatie over individuele netbeheerders en de gehele sector.",
-      "url": "https://www.acm.nl/nl/publicaties/kwaliteitsmonitor-regionale-netbeheerders-en-tennet-2025",
-      "publishedAt": "2026-12-01T09:30:00.000Z",
-      "language": "nl"
-    },
-    {
       "id": "eu-25e9b07179b9",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -295,17 +306,6 @@
       "title": "EU backs global compact to cut energy bills and emissions from buildings",
       "description": "Today, the European Union has endorsed the Antalya Compact for Energy Efficient Buildings, an initiative to reduce buildings’ energy intensity - energy consumed per m² - by at least 25% by 2035.",
       "url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
-      "publishedAt": "2026-11-19T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-0c56c63ce3ee",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Gas Coordination Group confirms EU’s winter preparedness, importance of gas storage through the winter",
-      "description": "Despite challenging price conditions and continued geopolitical uncertainty, experts from the EU countries, the Commission and stakeholder associations confirmed once again today in the latest meeting of the Gas Coordination Group that the EU is prepared for…",
-      "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-eus-winter-preparedness-importance-gas-storage-through-winter-2026-11-20_en",
       "publishedAt": "2026-11-19T23:00:00.000Z",
       "language": "en"
     },
@@ -495,17 +495,6 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/15/kabinet-verhoogt-steun-voor-nieuwe-noordzee-windparken-ijmuiden-ver-gamma",
       "publishedAt": "2026-06-15T10:15:00.000Z",
       "language": "nl"
-    },
-    {
-      "id": "rijksoverheid-eee5db762dee",
-      "source": "rijksoverheid",
-      "sourceLabel": "Rijksoverheid",
-      "feed": "Rijksoverheid · klimaatverandering",
-      "title": "Nog voor € 322,5 miljoen aan subsidie beschikbaar voor verduurzaming van je huis in 2026",
-      "description": "Minister Elanor Boekholt-O’Sullivan start vandaag de landelijke isolatiecampagne ‘Is jouw huis klaar voor de toekomst?'. Via verbeterjehuis.nl kunnen woningbezitters informatie vinden over subsidies, energiebesparende maatregelen en stappen om...",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/04/nog-voor-euro-3225-miljoen-aan-subsidie-beschikbaar-voor-verduurzaming-van-je-huis-in-2026",
-      "publishedAt": "2026-06-04T06:18:00.000Z",
-      "language": "nl"
     }
   ],
   "sources": {
@@ -513,21 +502,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-08T04:59:41.239Z",
+      "updatedAt": "2026-12-08T18:15:34.534Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 6,
-      "updatedAt": "2026-12-08T04:59:41.239Z",
+      "count": 5,
+      "updatedAt": "2026-12-08T18:15:34.535Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-08T04:59:41.239Z",
+      "updatedAt": "2026-12-08T18:15:34.535Z",
       "failedFeeds": []
     }
   }
