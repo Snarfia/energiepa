@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:11:46.137Z",
+  "updatedAt": "2026-12-08T04:59:41.239Z",
   "items": [
     {
       "id": "acm-0f0e88c9ceca",
@@ -112,17 +112,6 @@
       "language": "en"
     },
     {
-      "id": "eu-3e2ffa7302e5",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Commissioner Hoekstra and industry representatives look to boost heat pump affordability and unlock growth",
-      "description": "Commissioner for Climate, Net-Zero and Clean Growth, Wopke Hoekstra met with representatives of the European heat pump industry to explore ways to make heat pumps more affordable and expand their uptake.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "eu-b8b4f6b83702",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -141,6 +130,17 @@
       "title": "5 things you should know about how climate policy can save you money",
       "description": "5 things you should know about how climate policy can save you money",
       "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-3e2ffa7302e5",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "Commissioner Hoekstra and industry representatives look to boost heat pump affordability and unlock growth",
+      "description": "Commissioner for Climate, Net-Zero and Clean Growth, Wopke Hoekstra met with representatives of the European heat pump industry to explore ways to make heat pumps more affordable and expand their uptake.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -513,21 +513,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-07T15:11:46.136Z",
+      "updatedAt": "2026-12-08T04:59:41.239Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 6,
-      "updatedAt": "2026-12-07T15:11:46.137Z",
+      "updatedAt": "2026-12-08T04:59:41.239Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-07T15:11:46.137Z",
+      "updatedAt": "2026-12-08T04:59:41.239Z",
       "failedFeeds": []
     }
   }
