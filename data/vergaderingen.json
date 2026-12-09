@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:45:05.852Z",
+  "updatedAt": "2026-12-09T17:53:29.250Z",
   "items": [
     {
       "id": "nl-cec69cdaf5ca",
@@ -15,19 +15,6 @@
       "language": "nl"
     },
     {
-      "id": "nl-c732acbeb1d4",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Een verbod op fossiele reclame",
-      "startAt": "2026-12-09T13:00:00+01:00",
-      "endAt": "2026-12-09T15:15:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Rondetafelgesprek",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07634",
-      "language": "nl"
-    },
-    {
       "id": "nl-c37e255c62bd",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -39,6 +26,19 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08839",
       "language": "nl"
+    },
+    {
+      "id": "eu-b98ad71654f7",
+      "source": "eu",
+      "sourceLabel": "Europese Commissie",
+      "title": "Webinar on Raw Materials Mechanism: opening of the project development round",
+      "startAt": "2026-12-15T09:00:00",
+      "endAt": "2026-12-15T10:30:00",
+      "location": "Europa / online",
+      "type": "Europees energie-evenement",
+      "description": "The European Commission organises this webinar to present the new project development round of the raw materials mechanism, launched under the EU energy and raw materials platform.",
+      "url": "https://single-market-economy.ec.europa.eu/events/webinar-raw-materials-mechanism-opening-project-development-round-2026-12-15_en",
+      "language": "en"
     },
     {
       "id": "eu-88caac44ab5b",
@@ -67,19 +67,6 @@
       "language": "nl"
     },
     {
-      "id": "nl-f70d6f54796a",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Verduurzaming Industrie",
-      "startAt": "2026-12-17T13:00:00+01:00",
-      "endAt": "2026-12-17T17:00:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Commissiedebat",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02571",
-      "language": "nl"
-    },
-    {
       "id": "nl-884c45555b6b",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -93,16 +80,29 @@
       "language": "nl"
     },
     {
-      "id": "nl-5982dc6db3cf",
+      "id": "nl-f70d6f54796a",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
-      "title": "Mijnbouw",
+      "title": "Verduurzaming Industrie",
       "startAt": "2027-01-13T10:00:00+01:00",
       "endAt": "2027-01-13T14:00:00+01:00",
       "location": "Tweede Kamer, Den Haag",
       "type": "Commissiedebat",
       "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05097",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09409",
+      "language": "nl"
+    },
+    {
+      "id": "nl-4b0a4b35e671",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-01-19T17:00:00+01:00",
+      "endAt": "2027-01-19T17:30:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Procedurevergadering",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07977",
       "language": "nl"
     },
     {
@@ -184,6 +184,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-d1c289f5ef54",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-02-02T17:00:00+01:00",
+      "endAt": "2027-02-02T17:30:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Procedurevergadering",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07978",
+      "language": "nl"
+    },
+    {
       "id": "nl-46a26e174111",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -194,6 +207,45 @@
       "type": "Commissiedebat",
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05152",
+      "language": "nl"
+    },
+    {
+      "id": "nl-5982dc6db3cf",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Mijnbouw",
+      "startAt": "2027-02-10T10:00:00+01:00",
+      "endAt": "2027-02-10T14:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Commissiedebat",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09407",
+      "language": "nl"
+    },
+    {
+      "id": "nl-ac77761b8749",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-02-17T10:00:00+01:00",
+      "endAt": "2027-02-17T10:30:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Procedurevergadering",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07979",
+      "language": "nl"
+    },
+    {
+      "id": "nl-b120611066a3",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-03-10T10:00:00+01:00",
+      "endAt": "2027-03-10T11:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Procedurevergadering",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07981",
       "language": "nl"
     },
     {
@@ -208,21 +260,34 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
       "language": "nl"
+    },
+    {
+      "id": "nl-338a53a99aa9",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-03-24T10:00:00+01:00",
+      "endAt": "2027-03-24T11:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Procedurevergadering",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07982",
+      "language": "nl"
     }
   ],
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 15,
-      "updatedAt": "2026-12-09T03:45:05.852Z",
+      "count": 19,
+      "updatedAt": "2026-12-09T17:53:29.250Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-09T03:45:05.852Z",
+      "count": 2,
+      "updatedAt": "2026-12-09T17:53:29.250Z",
       "error": null
     }
   }

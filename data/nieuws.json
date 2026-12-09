@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09T03:45:04.763Z",
+  "updatedAt": "2026-12-09T17:53:28.270Z",
   "items": [
+    {
+      "id": "eu-111adb30272a",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Commission publishes opinions on EU countries electricity risk-preparedness plans",
+      "description": "The Commission today published its opinions on the risk-preparedness plans submitted by EU countries for the electricity sector.",
+      "url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "rijksoverheid-5635112295f5",
       "source": "rijksoverheid",
@@ -32,50 +43,6 @@
       "description": "De Wet collectieve warmte treedt op 1 januari 2027 in werking. Daarom moet de ACM haar besluiten die zien op het rendementstoezicht aanpassen.",
       "url": "https://www.acm.nl/nl/publicaties/acm-neemt-besluiten-rendementstoezicht-wet-collectieve-warmte",
       "publishedAt": "2026-12-07T13:56:42.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-31c25eca203c",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Reactie ACM op uitspraak Hoge Raad over het aanpassen van tarieven variabele energiecontracten van Vattenfall",
-      "description": "De rechtszaak over het aanpassen van tarieven van variabele energiecontracten van Vattenfall moet opnieuw behandeld worden door het Gerechtshof.",
-      "url": "https://www.acm.nl/nl/publicaties/reactie-acm-op-uitspraak-hoge-raad-over-het-aanpassen-van-tarieven-variabele-energiecontracten-van-vattenfall",
-      "publishedAt": "2026-12-04T12:05:42.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-c39a3e66c9e8",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tarievenbesluit warmte 2027",
-      "description": "De ACM stelt voor 2027 de wettelijke maximumtarieven voor warmte vast.",
-      "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-35013a29cbf5",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "ACM stelt maximumtarieven warmte 2027 vast",
-      "description": "Een gemiddeld huishouden met een aansluiting op een warmtenet en een verbruik van 25 GJ betaalt in 2027 maximaal €2.386 voor de levering van warmte.",
-      "url": "https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-f4e331a57d86",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Intrekking leveringsvergunning Coöperatie NLD op eigen verzoek",
-      "description": "De ACM heeft de leveringsvergunning van Coöperatie NLD voor het leveren van elektriciteit en gas aan eindafnemers met een kleine aansluiting ingetrokken op 20 november 2026.",
-      "url": "https://www.acm.nl/nl/publicaties/intrekking-leveringsvergunning-cooperatie-nld-op-eigen-verzoek",
-      "publishedAt": "2026-12-02T09:00:00.000Z",
       "language": "nl"
     },
     {
@@ -299,17 +266,6 @@
       "language": "en"
     },
     {
-      "id": "eu-29cfce8a4a08",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "EU backs global compact to cut energy bills and emissions from buildings",
-      "description": "Today, the European Union has endorsed the Antalya Compact for Energy Efficient Buildings, an initiative to reduce buildings’ energy intensity - energy consumed per m² - by at least 25% by 2035.",
-      "url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
-      "publishedAt": "2026-11-19T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-f74df790fd3a",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -502,21 +458,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-09T03:45:04.762Z",
+      "updatedAt": "2026-12-09T17:53:28.270Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 5,
-      "updatedAt": "2026-12-09T03:45:04.763Z",
+      "count": 1,
+      "updatedAt": "2026-12-09T17:53:28.270Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-09T03:45:04.763Z",
+      "updatedAt": "2026-12-09T17:53:28.270Z",
       "failedFeeds": []
     }
   }
