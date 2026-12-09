@@ -1,24 +1,11 @@
 {
-  "updatedAt": "2026-12-08T18:15:35.700Z",
+  "updatedAt": "2026-12-09T03:45:05.852Z",
   "items": [
-    {
-      "id": "nl-f685c17ab5bc",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026”",
-      "startAt": "2026-12-08T18:00:00+01:00",
-      "endAt": "2026-12-08T21:00:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Commissiedebat",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04755",
-      "language": "nl"
-    },
     {
       "id": "nl-cec69cdaf5ca",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
-      "title": "(onder voorbehoud) Tweeminutendebat Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026 (CD 8/12)",
+      "title": "Tweeminutendebat Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026 (CD 8/12)",
       "startAt": "2026-12-09T10:15:00+01:00",
       "endAt": "2026-12-09T10:40:00+01:00",
       "location": "Tweede Kamer, Den Haag",
@@ -227,15 +214,15 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 16,
-      "updatedAt": "2026-12-08T18:15:35.700Z",
+      "count": 15,
+      "updatedAt": "2026-12-09T03:45:05.852Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-08T18:15:35.700Z",
+      "updatedAt": "2026-12-09T03:45:05.852Z",
       "error": null
     }
   }
