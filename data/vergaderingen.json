@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-09T17:53:29.250Z",
+  "updatedAt": "2026-12-10T07:35:51.663Z",
   "items": [
-    {
-      "id": "nl-cec69cdaf5ca",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Tweeminutendebat Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026 (CD 8/12)",
-      "startAt": "2026-12-09T10:15:00+01:00",
-      "endAt": "2026-12-09T10:40:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Plenair debat (tweeminutendebat)",
-      "description": "TK",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09195",
-      "language": "nl"
-    },
     {
       "id": "nl-c37e255c62bd",
       "source": "nl",
@@ -279,15 +266,15 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 19,
-      "updatedAt": "2026-12-09T17:53:29.250Z",
+      "count": 18,
+      "updatedAt": "2026-12-10T07:35:51.663Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-09T17:53:29.250Z",
+      "updatedAt": "2026-12-10T07:35:51.663Z",
       "error": null
     }
   }

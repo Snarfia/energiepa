@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09T17:53:28.270Z",
+  "updatedAt": "2026-12-10T07:35:50.476Z",
   "items": [
+    {
+      "id": "rijksoverheid-7cc07e042a6f",
+      "source": "rijksoverheid",
+      "sourceLabel": "Rijksoverheid",
+      "feed": "Rijksoverheid · duurzame energie",
+      "title": "Kabinet wil stroomnet sneller uitbreiden met stikstofvrijstelling",
+      "description": "De EU-landen hebben vandaag onder meer ingestemd met een stikstofvrijstelling voor de uitbreiding van het stroomnet. Dit heeft de Europese Commissie op voorstel van Nederland opgenomen in het zogenaamde Grids Package, omdat uitbreiding van het...",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/kabinet-wil-stroomnet-sneller-uitbreiden-met-stikstofvrijstelling",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "language": "nl"
+    },
     {
       "id": "eu-111adb30272a",
       "source": "eu",
@@ -440,17 +451,6 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/17/twee-nucleaire-kennishubs-van-start-om-kennis-innovatie-en-talent-voor-de-energietransitie-te-versterken",
       "publishedAt": "2026-06-17T14:30:00.000Z",
       "language": "nl"
-    },
-    {
-      "id": "rijksoverheid-a2f250285821",
-      "source": "rijksoverheid",
-      "sourceLabel": "Rijksoverheid",
-      "feed": "Rijksoverheid · duurzame energie",
-      "title": "Kabinet verhoogt steun voor nieuwe Noordzee-windparken IJmuiden Ver Gamma",
-      "description": "Het kabinet trekt extra financiële steun uit voor twee nieuwe windparken op de Noordzee. Door de maximale tenderbedragen voor IJmuiden Ver Gamma-A en Gamma-B te verhogen, verwacht het kabinet voldoende belangstelling uit de markt voor de...",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/15/kabinet-verhoogt-steun-voor-nieuwe-noordzee-windparken-ijmuiden-ver-gamma",
-      "publishedAt": "2026-06-15T10:15:00.000Z",
-      "language": "nl"
     }
   ],
   "sources": {
@@ -458,21 +458,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-09T17:53:28.270Z",
+      "updatedAt": "2026-12-10T07:35:50.475Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-09T17:53:28.270Z",
+      "updatedAt": "2026-12-10T07:35:50.476Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-09T17:53:28.270Z",
+      "updatedAt": "2026-12-10T07:35:50.476Z",
       "failedFeeds": []
     }
   }
