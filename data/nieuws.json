@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-10T07:35:50.476Z",
+  "updatedAt": "2026-12-11T01:30:41.748Z",
   "items": [
+    {
+      "id": "acm-039bc0de9ae8",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "ACM breidt mogelijkheden flexibel gebruik stroomnet uit",
+      "description": "Grote bedrijven kunnen ook in gebieden waar het stroomnet nog niet vol zit korting op hun nettarief krijgen als ze minder stroom verbruiken tijdens de piek.",
+      "url": "https://www.acm.nl/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "language": "nl"
+    },
     {
       "id": "rijksoverheid-7cc07e042a6f",
       "source": "rijksoverheid",
@@ -11,6 +22,17 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/kabinet-wil-stroomnet-sneller-uitbreiden-met-stikstofvrijstelling",
       "publishedAt": "2026-12-10T07:00:00.000Z",
       "language": "nl"
+    },
+    {
+      "id": "eu-7ee49e40a371",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "The North Seas Energy Cooperation advance on regional offshore wind deployment",
+      "description": "The European Commission and energy ministers of Denmark, Germany, the Netherlands, Belgium, France, Luxembourg, Ireland and Norway met today in the North Seas Energy Cooperation format (NSEC), under the German and Commission 2026 NSEC co-Presidency.",
+      "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "language": "en"
     },
     {
       "id": "eu-111adb30272a",
@@ -44,17 +66,6 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
       "publishedAt": "2026-12-07T23:00:00.000Z",
       "language": "en"
-    },
-    {
-      "id": "acm-0f0e88c9ceca",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "ACM neemt besluiten rendementstoezicht Wet collectieve warmte",
-      "description": "De Wet collectieve warmte treedt op 1 januari 2027 in werking. Daarom moet de ACM haar besluiten die zien op het rendementstoezicht aanpassen.",
-      "url": "https://www.acm.nl/nl/publicaties/acm-neemt-besluiten-rendementstoezicht-wet-collectieve-warmte",
-      "publishedAt": "2026-12-07T13:56:42.000Z",
-      "language": "nl"
     },
     {
       "id": "eu-ca514ec6886b",
@@ -108,6 +119,17 @@
       "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
       "description": "Tomorrow, Commissioner for Energy and Housing Dan Jørgensen will carry out his country visit to Belgium to exchange on how to make energy and housing more affordable with federal, regional and local authorities and stakeholders.",
       "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-49ea2ed85328",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Press remarks by Executive Vice-President Teresa Ribera, and Commissioners Dan Jørgensen and Ekaterina Zaharieva on the revision of the Energy Security framework and Fusi",
+      "description": "On 2 December the Commission adopted a communication and 2 proposals to strengthen the EU's energy security and speed up the development of fusion energy.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2651",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -233,17 +255,6 @@
       "language": "en"
     },
     {
-      "id": "eu-5b3507102b5b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Representatives of European regions and local communities gather in Dublin to accelerate adaptation to climate change",
-      "description": "Fifth EU Mission Forum on Adaptation to Climate Change to highlight importance of proactively preparing for climate risks, protecting people, and keeping Europe’s economy productive and competitive.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/representatives-european-regions-and-local-communities-gather-dublin-accelerate-adaptation-climate-2026-11-24-0_en",
-      "publishedAt": "2026-11-23T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-c43683400798",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -264,17 +275,6 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/23/landelijke-campagne-nieuwe-energie-roept-nederlanders-op-stroompiek-te-vermijden",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "language": "nl"
-    },
-    {
-      "id": "eu-58050056a283",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "EU stood firm for ambition and implementation at COP31",
-      "description": "Yesterday at the COP31 UN Climate Change Conference in Antalya, the European Union and all 27 Member States in unity showed the world their firm stance to limit global warming through the Paris Agreement and their determination to implement climate…",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2538",
-      "publishedAt": "2026-11-22T23:00:00.000Z",
-      "language": "en"
     },
     {
       "id": "rijksoverheid-f74df790fd3a",
@@ -458,21 +458,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-10T07:35:50.475Z",
+      "updatedAt": "2026-12-11T01:30:41.748Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-10T07:35:50.476Z",
+      "updatedAt": "2026-12-11T01:30:41.748Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-10T07:35:50.476Z",
+      "updatedAt": "2026-12-11T01:30:41.748Z",
       "failedFeeds": []
     }
   }

@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-10T07:35:51.663Z",
+  "updatedAt": "2026-12-11T01:30:42.864Z",
   "items": [
-    {
-      "id": "nl-c37e255c62bd",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Expertgroep Gezondheid IJmond over haar derde advies",
-      "startAt": "2026-12-10T11:15:00+01:00",
-      "endAt": "2026-12-10T12:00:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Technische briefing",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08839",
-      "language": "nl"
-    },
     {
       "id": "eu-b98ad71654f7",
       "source": "eu",
@@ -210,6 +197,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-cae2481888cb",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Initiatiefnota van het lid Ceder over het effectiever oplossen en duurzaam voorkomen van problematische schulden",
+      "startAt": "2027-02-15T10:00:00+01:00",
+      "endAt": "2027-02-15T14:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Notaoverleg",
+      "description": "vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09329",
+      "language": "nl"
+    },
+    {
       "id": "nl-ac77761b8749",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -267,14 +267,14 @@
       "label": "Tweede Kamer",
       "status": "ok",
       "count": 18,
-      "updatedAt": "2026-12-10T07:35:51.663Z",
+      "updatedAt": "2026-12-11T01:30:42.863Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-10T07:35:51.663Z",
+      "updatedAt": "2026-12-11T01:30:42.864Z",
       "error": null
     }
   }
