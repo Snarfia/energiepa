@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-11T01:30:41.748Z",
+  "updatedAt": "2026-12-11T18:05:52.605Z",
   "items": [
+    {
+      "id": "rijksoverheid-4481677911a5",
+      "source": "rijksoverheid",
+      "sourceLabel": "Rijksoverheid",
+      "feed": "Rijksoverheid · duurzame energie",
+      "title": "Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales",
+      "description": "Het kabinet gaat verder met Terneuzen als locatie voor de eerste twee grote kerncentrales. De twee locaties in de Groningse Eemshaven vallen voor nu af. De komende tijd werkt het kabinet uit onder welke randvoorwaarden de kerncentrales in...",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales",
+      "publishedAt": "2026-12-11T13:45:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-65e89a58e289",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Energiemonitor ACM: Hoogste inzet kolencentrales sinds 2022",
+      "description": "Van juni tot en met november wekten kolencentrales twee tot drie keer zoveel elektriciteit op als in dezelfde periode in de jaren 2023 tot en met 2025.",
+      "url": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-hoogste-inzet-kolencentrales-sinds-2022",
+      "publishedAt": "2026-12-11T10:45:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-8f82b3294e82",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "RENEWFM: 8 solar projects selected for €38.2 million in Finland and Bulgaria",
+      "description": "The European Commission has selected 8 solar photovoltaic (PV) projects under the 2026 call of the EU Renewable Energy Financing Mechanism (RENEWFM).",
+      "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-039bc0de9ae8",
       "source": "acm",
@@ -65,6 +98,17 @@
       "description": "Today, the European Commission has opened five new calls for proposals under the Innovation Fund, with a total budget of €5.2 billion in EU Emissions Trading System (EU ETS) revenues.",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
       "publishedAt": "2026-12-07T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-e1efff1c8dc5",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
+      "description": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
+      "url": "https://www.eib.org/en/press/news/news-eib-backs-subsidy-free-zeevonk-phase-1-offshore-wind-project-in-the-netherlands-with-eur210-million-financing",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
       "language": "en"
     },
     {
@@ -134,6 +178,17 @@
       "language": "en"
     },
     {
+      "id": "eu-895dd547ed0b",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "5 things you should know about how climate policy can save you money",
+      "description": "Cutting energy waste, making smarter everyday choices and preparing for extreme weather can help protect household budgets.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "language": "en"
+    },
+    {
       "id": "eu-b8b4f6b83702",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -141,17 +196,6 @@
       "title": "Innovation Fund awards €543 million to almost 50 heat and hydrogen projects",
       "description": "A total of 49 projects have signed grant agreements worth €543 million following the Innovation Fund 2025 Heat and Hydrogen Auctions launched in December 2025.",
       "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-895dd547ed0b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "5 things you should know about how climate policy can save you money",
-      "description": "5 things you should know about how climate policy can save you money",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -230,28 +274,6 @@
       "description": "The 2027 arrangements for the transfers of emission allowances between the registries of the EU Emissions Trading System and the Swiss Emissions Trading System have been agreed, in application of the EU and Swiss Linking Agreement.",
       "url": "https://climate.ec.europa.eu/news-other-reads/news/2027-arrangements-execution-transfers-between-emission-trading-registries-eu-and-switzerland-2026-11-26_en",
       "publishedAt": "2026-11-25T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-77cfe18b3b70",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Commission awards €477 million in grants to cleantech projects under the Innovation Fund",
-      "description": "Today, ten additional projects selected under the Innovation Fund 2024 call (IF24 Call) have signed Grant Agreements with the European Climate, Infrastructure and Environment Executive Agency (CINEA).",
-      "url": "https://cinea.ec.europa.eu/news-events/news/commission-awards-eur477-million-grants-cleantech-projects-under-innovation-fund-2026-11-25_en",
-      "publishedAt": "2026-11-24T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-9ba1415776c6",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commissioner Jørgensen in Ireland to advance work on energy and housing affordability",
-      "description": "On 25–26 November, Commissioner for Energy and Housing Dan Jørgensen will be in Dublin, Ireland, to exchange with national and local policymakers on ways to tackle two of the most urgent issues affecting European citizens and businesses: housing and energy…",
-      "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-ireland-advance-work-energy-and-housing-affordability-2026-11-24_en",
-      "publishedAt": "2026-11-23T23:00:00.000Z",
       "language": "en"
     },
     {
@@ -440,17 +462,6 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/19/kabinet-neemt-maatregelen-om-stroomtekorten-in-de-toekomst-te-voorkomen",
       "publishedAt": "2026-06-19T12:02:00.000Z",
       "language": "nl"
-    },
-    {
-      "id": "rijksoverheid-d9de845c3125",
-      "source": "rijksoverheid",
-      "sourceLabel": "Rijksoverheid",
-      "feed": "Rijksoverheid · duurzame energie",
-      "title": "2 nucleaire kennishubs van start om kennis, innovatie en talent voor de energietransitie te versterken",
-      "description": "Het kabinet stelt € 5,6 miljoen beschikbaar voor de oprichting van twee kennishubs waar verschillende Nederlandse Hogescholen samen aan onderwijs en onderzoek op het gebied van Kernenergie gaan werken. Dit maakte staatssecretaris de Bat bekend bij...",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/17/twee-nucleaire-kennishubs-van-start-om-kennis-innovatie-en-talent-voor-de-energietransitie-te-versterken",
-      "publishedAt": "2026-06-17T14:30:00.000Z",
-      "language": "nl"
     }
   ],
   "sources": {
@@ -458,21 +469,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-11T01:30:41.748Z",
+      "updatedAt": "2026-12-11T18:05:52.605Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-11T01:30:41.748Z",
+      "count": 2,
+      "updatedAt": "2026-12-11T18:05:52.605Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-11T01:30:41.748Z",
+      "updatedAt": "2026-12-11T18:05:52.605Z",
       "failedFeeds": []
     }
   }
