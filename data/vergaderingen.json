@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:28:55.412Z",
+  "updatedAt": "2026-12-13T01:59:12.710Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -267,15 +267,15 @@
       "label": "Tweede Kamer",
       "status": "ok",
       "count": 18,
-      "updatedAt": "2026-12-12T09:28:55.412Z",
+      "updatedAt": "2026-12-13T01:59:12.710Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
-      "status": "fallback",
+      "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-12T09:28:55.412Z",
-      "error": "https://energy.ec.europa.eu/node/4/rss_en: HTTP 429"
+      "updatedAt": "2026-12-13T01:59:12.710Z",
+      "error": null
     }
   }
 }
