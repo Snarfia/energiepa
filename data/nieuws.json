@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-15T05:01:22.975Z",
+  "updatedAt": "2026-12-16T02:15:54.192Z",
   "items": [
+    {
+      "id": "acm-1fc00e0bc35b",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Verslag tweede klankbordgroep kostengebaseerde tariefregulering warmte",
+      "description": "Verslag van de tweede klankbordgroep kostengebaseerde tariefregulering warmte. Onderwerp was de manier waarop activa en afschrijvingen vorm kunnen krijgen in de methode.",
+      "url": "https://www.acm.nl/nl/publicaties/verslag-tweede-klankbordgroep-kostengebaseerde-tariefregulering-warmte",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-b85cf59ebdd2",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Na onderzoek ACM stopt energieleverancier Innova Energie met extra terugleverkosten voor huishoudens met oude meter",
+      "description": "Energieleverancier Innova Energie stopt met het in rekening brengen van extra vaste terugleverkosten voor klanten die een oude analoge stroommeter hebben.",
+      "url": "https://www.acm.nl/nl/publicaties/na-onderzoek-acm-stopt-energieleverancier-innova-energie-met-extra-terugleverkosten-voor-huishoudens-met-oude-meter",
+      "publishedAt": "2026-12-15T11:15:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-2b68bff3fdf3",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Launch of consultation on the list of candidate PCIs and PMIs",
+      "description": "European Commission opens consultation on candidate Projects of Common Interest and Projects of Mutual Interest",
+      "url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en",
+      "publishedAt": "2026-12-14T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-7bac4ca71a50",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Gas Coordination Group confirms preparedness for winter",
+      "description": "Experts from EU countries and the Commission met today in the Gas Coordination Group to take stock of the security of gas supply situation in the EU.",
+      "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
+      "publishedAt": "2026-12-14T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-d858f2a0938a",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Lithuanian capital Vilnius to upgrade and green district heating with EIB financing of up to €50 million",
+      "description": "expand and decarbonise its district heating system with the support of a loan of up to €50 million that municipal utility Gijos is receiving from the European Investment Bank (EIB).",
+      "url": "https://www.eib.org/en/press/all/2026-505-lithuanian-capital-vilnius-to-upgrade-and-green-district-heating-with-eib-financing-of-up-to-eur50-million",
+      "publishedAt": "2026-12-14T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-08035150a2bf",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "European Investment Bank provides €200 million to finance EAM’s electricity grid expansion",
+      "description": "The European Investment Bank (EIB) is providing a €200 million loan to municipally owned energy supplier EAM to support the expansion and modernisation of the electricity grid in central Germany.",
+      "url": "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion",
+      "publishedAt": "2026-12-14T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "rijksoverheid-4481677911a5",
       "source": "rijksoverheid",
@@ -33,17 +99,6 @@
       "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
       "publishedAt": "2026-12-10T23:00:00.000Z",
       "language": "en"
-    },
-    {
-      "id": "acm-039bc0de9ae8",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "ACM breidt mogelijkheden flexibel gebruik stroomnet uit",
-      "description": "Grote bedrijven kunnen ook in gebieden waar het stroomnet nog niet vol zit korting op hun nettarief krijgen als ze minder stroom verbruiken tijdens de piek.",
-      "url": "https://www.acm.nl/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "language": "nl"
     },
     {
       "id": "rijksoverheid-7cc07e042a6f",
@@ -230,50 +285,6 @@
       "description": "The European Commission today launched the Pan-European Investment Platform for Affordable and Sustainable Housing. It is a key initiative to unlock investment and accelerate the delivery of more affordable and sustainable homes, especially for low- and…",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
       "publishedAt": "2026-11-30T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-389742b8878a",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
-      "description": "The European Commission has approved a €5.5 billion Finnish tax credit scheme to support clean industrial investments in line with the objectives of the Clean Industrial Deal.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
-      "publishedAt": "2026-11-29T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-dff0eaea2543",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "EIB and UniCredit pledge up to €1.6bn in investments to support wind energy in Europe, starting with Fincantieri for projects in the offshore wind sector",
-      "description": "The EIB is providing a €100m counter-guarantee on UniCredit trade finance products, aimed at mobilising up to €1.6bn of investment across Europe’s wind energy supply chain.",
-      "url": "https://www.eib.org/en/press/all/2026-446-eib-and-unicredit-pledge-up-to-eur1-6bn-in-investments-to-support-wind-energy-in-europe-starting-with-fincantieri-for-projects-in-the-offshore-wind-sector",
-      "publishedAt": "2026-11-26T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-c9bce41a0ee1",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Mark your calendars: European Sustainable Energy Week 23-25 June 2027",
-      "description": "As Europe continues to strengthen its energy security, competitiveness and resilience, the European Sustainable Energy Week (EUSEW) will bring the clean energy community together to discuss key policy trends and perspectives.",
-      "url": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
-      "publishedAt": "2026-11-25T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-faeb4f7b0201",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "2027 arrangements for the execution of transfers between the emission trading registries of the EU and Switzerland",
-      "description": "The 2027 arrangements for the transfers of emission allowances between the registries of the EU Emissions Trading System and the Swiss Emissions Trading System have been agreed, in application of the EU and Swiss Linking Agreement.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/2027-arrangements-execution-transfers-between-emission-trading-registries-eu-and-switzerland-2026-11-26_en",
-      "publishedAt": "2026-11-25T23:00:00.000Z",
       "language": "en"
     },
     {
@@ -469,21 +480,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-15T05:01:22.974Z",
+      "updatedAt": "2026-12-16T02:15:54.191Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-15T05:01:22.975Z",
+      "count": 3,
+      "updatedAt": "2026-12-16T02:15:54.192Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-15T05:01:22.975Z",
+      "updatedAt": "2026-12-16T02:15:54.192Z",
       "failedFeeds": []
     }
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:01:24.263Z",
+  "updatedAt": "2026-12-16T02:15:55.078Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -26,19 +26,6 @@
       "description": "The Energy Transition Expertise Centre (ENTEC2) is organising a workshop to discuss and present the study “The future EU energy system: System pathways to 2040/2050, disruptive technologies and trade-offs”.",
       "url": "https://energy.ec.europa.eu/events/entec2-workshop-future-eu-energy-system-2026-12-15_en",
       "language": "en"
-    },
-    {
-      "id": "nl-6b622c2659a2",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Petitie campagne 'Frituurvet, Recycle Het!' namens MVO op 15 december 2026",
-      "startAt": "2026-12-15T13:15:00+01:00",
-      "endAt": "2026-12-15T13:30:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Petitie",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09348",
-      "language": "nl"
     },
     {
       "id": "nl-3ae3615f0486",
@@ -197,6 +184,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-c65573a96b4c",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Klimaatadaptatie",
+      "startAt": "2027-02-08T15:00:00+01:00",
+      "endAt": "2027-02-08T20:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Notaoverleg",
+      "description": "vaste commissie voor Infrastructuur en Waterstaat",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09049",
+      "language": "nl"
+    },
+    {
       "id": "nl-5982dc6db3cf",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -267,15 +267,15 @@
       "label": "Tweede Kamer",
       "status": "ok",
       "count": 18,
-      "updatedAt": "2026-12-15T05:01:24.263Z",
+      "updatedAt": "2026-12-16T02:15:55.078Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
-      "status": "ok",
+      "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-15T05:01:24.263Z",
-      "error": null
+      "updatedAt": "2026-12-16T02:15:55.078Z",
+      "error": "https://energy.ec.europa.eu/node/4/rss_en: HTTP 429"
     }
   }
 }
