@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:29:35.342Z",
+  "updatedAt": "2026-12-16T22:11:09.037Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -184,6 +184,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-4aa0e62b9b4f",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "WKR handel investeringen en klimaat",
+      "startAt": "2027-02-04T17:00:00+01:00",
+      "endAt": "2027-02-04T18:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Technische briefing",
+      "description": "vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09541",
+      "language": "nl"
+    },
+    {
       "id": "nl-c65573a96b4c",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -266,15 +279,15 @@
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 18,
-      "updatedAt": "2026-12-16T13:29:35.342Z",
+      "count": 19,
+      "updatedAt": "2026-12-16T22:11:09.037Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-16T13:29:35.342Z",
+      "updatedAt": "2026-12-16T22:11:09.037Z",
       "error": null
     }
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:29:34.178Z",
+  "updatedAt": "2026-12-16T22:11:07.978Z",
   "items": [
     {
       "id": "acm-160d3b16e0f2",
@@ -13,13 +13,13 @@
       "language": "nl"
     },
     {
-      "id": "eu-850b0721fd50",
+      "id": "eu-95d9c5c77a8d",
       "source": "eu",
       "sourceLabel": "EU Commissie",
       "feed": "Europese Commissie · energie",
-      "title": "In focus: Save energy and money with the EU tyres label",
-      "description": "Did you know that all tyres purchased in the EU must come with an EU energy label?",
-      "url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
+      "title": "Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors",
+      "description": "The Commission has released the results of a new study on the cybersecurity vulnerabilities in the gas, oil and hydrogen sectors.",
+      "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
       "publishedAt": "2026-12-15T23:00:00.000Z",
       "language": "en"
     },
@@ -35,6 +35,17 @@
       "language": "en"
     },
     {
+      "id": "eu-850b0721fd50",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "In focus: Save energy and money with the EU tyres label",
+      "description": "Did you know that all tyres purchased in the EU must come with an EU energy label?",
+      "url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
+    {
       "id": "eu-9f9052bab16e",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -42,6 +53,28 @@
       "title": "Commission approves plans worth over €2.6 billion to help cut energy and transport costs in Croatia and the Netherlands",
       "description": "Today, the European Commission adopted the Social Climate Plans of Croatia and the Netherlands. The two plans together will mobilise over €2.6 billion until 2032 from the Social Climate Fund.",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-7ab02f823182",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "EU and India sign new Partnership Platform for Climate Support",
+      "description": "Today, Commissioner for Climate, Net Zero and Clean Growth Wopke Hoekstra and India’s Minister of Commerce and Industry Piyush Goyal signed a Memorandum of Understanding to establish a new EU-India Partnership Platform for Climate Support.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-31e8f31b5925",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "Revised 2027 EU ETS2 auction calendars published",
+      "description": "Today, the European Energy Exchange (EEX) published the revised 2027 EU ETS2 auction calendars.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/revised-2027-eu-ets2-auction-calendars-published-2026-12-16_en",
       "publishedAt": "2026-12-15T23:00:00.000Z",
       "language": "en"
     },
@@ -266,39 +299,6 @@
       "language": "en"
     },
     {
-      "id": "eu-ca514ec6886b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
-      "description": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-49ea2ed85328",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Press remarks by Executive Vice-President Teresa Ribera, and Commissioners Dan Jørgensen and Ekaterina Zaharieva on the revision of the Energy Security framework and Fusi",
-      "description": "On 2 December the Commission adopted a communication and 2 proposals to strengthen the EU's energy security and speed up the development of fusion energy.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2651",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-b8b4f6b83702",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Innovation Fund awards €543 million to almost 50 heat and hydrogen projects",
-      "description": "A total of 49 projects have signed grant agreements worth €543 million following the Innovation Fund 2025 Heat and Hydrogen Auctions launched in December 2025.",
-      "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-c43683400798",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -491,21 +491,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-16T13:29:34.177Z",
+      "updatedAt": "2026-12-16T22:11:07.977Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 4,
-      "updatedAt": "2026-12-16T13:29:34.178Z",
+      "updatedAt": "2026-12-16T22:11:07.978Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-16T13:29:34.178Z",
+      "updatedAt": "2026-12-16T22:11:07.978Z",
       "failedFeeds": []
     }
   }
