@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-16T02:15:54.192Z",
+  "updatedAt": "2026-12-16T13:29:34.178Z",
   "items": [
+    {
+      "id": "acm-160d3b16e0f2",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "ACM: supermarktprijzen in Nederland sterker gestegen dan in buurlanden door hogere kosten, concurrentie op A-merken blijft achter",
+      "description": "Supermarktprijzen in Nederland zijn tussen 2021-2025 sterker gestegen dan in Duitsland, België en Frankrijk. Dit komt door hogere belastingen, sterker gestegen loon- en energiekosten en de inkooppositie van supermarkten. Tegelijkertijd zijn de marges van…",
+      "url": "https://www.acm.nl/nl/publicaties/acm-supermarktprijzen-nederland-sterker-gestegen-dan-buurlanden-door-hogere-kosten-concurrentie-op-merken-blijft-achter",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-850b0721fd50",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "In focus: Save energy and money with the EU tyres label",
+      "description": "Did you know that all tyres purchased in the EU must come with an EU energy label?",
+      "url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-f2b0f8a154c6",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "December infringements package: key decisions on energy",
+      "description": "In the list of December infringements, there are 4 energy-related reasoned opinions.",
+      "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-9f9052bab16e",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "Commission approves plans worth over €2.6 billion to help cut energy and transport costs in Croatia and the Netherlands",
+      "description": "Today, the European Commission adopted the Social Climate Plans of Croatia and the Netherlands. The two plans together will mobilise over €2.6 billion until 2032 from the Social Climate Fund.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-1fc00e0bc35b",
       "source": "acm",
@@ -255,39 +299,6 @@
       "language": "en"
     },
     {
-      "id": "eu-3e2ffa7302e5",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Commissioner Hoekstra and industry representatives look to boost heat pump affordability and unlock growth",
-      "description": "Commissioner for Climate, Net-Zero and Clean Growth, Wopke Hoekstra met with representatives of the European heat pump industry to explore ways to make heat pumps more affordable and expand their uptake.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-25e9b07179b9",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "EIB provides EnBW with up to €1 billion in financing for SuedLink power line section",
-      "description": "EnBW is receiving a long-term loan of up to €1 billion from the European Investment Bank (EIB) to expand Germany’s electricity transmission grid.",
-      "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
-      "publishedAt": "2026-11-30T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-12f4fc7d644e",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission launches Pan-European Investment Platform for Affordable and Sustainable Housing",
-      "description": "The European Commission today launched the Pan-European Investment Platform for Affordable and Sustainable Housing. It is a key initiative to unlock investment and accelerate the delivery of more affordable and sustainable homes, especially for low- and…",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
-      "publishedAt": "2026-11-30T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-c43683400798",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -480,21 +491,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-16T02:15:54.191Z",
+      "updatedAt": "2026-12-16T13:29:34.177Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-12-16T02:15:54.192Z",
+      "count": 4,
+      "updatedAt": "2026-12-16T13:29:34.178Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-16T02:15:54.192Z",
+      "updatedAt": "2026-12-16T13:29:34.178Z",
       "failedFeeds": []
     }
   }
