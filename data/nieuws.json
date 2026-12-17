@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-17T02:20:58.555Z",
+  "updatedAt": "2026-12-17T10:56:04.433Z",
   "items": [
+    {
+      "id": "eu-0263d4712eeb",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · klimaat",
+      "title": "In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification",
+      "description": "On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-160d3b16e0f2",
       "source": "acm",
@@ -156,17 +167,6 @@
       "language": "nl"
     },
     {
-      "id": "acm-65e89a58e289",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Energiemonitor ACM: Hoogste inzet kolencentrales sinds 2022",
-      "description": "Van juni tot en met november wekten kolencentrales twee tot drie keer zoveel elektriciteit op als in dezelfde periode in de jaren 2023 tot en met 2025.",
-      "url": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-hoogste-inzet-kolencentrales-sinds-2022",
-      "publishedAt": "2026-12-11T10:45:00.000Z",
-      "language": "nl"
-    },
-    {
       "id": "eu-8f82b3294e82",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -284,17 +284,6 @@
       "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
       "description": "Tomorrow, Commissioner for Energy and Housing Dan Jørgensen will carry out his country visit to Belgium to exchange on how to make energy and housing more affordable with federal, regional and local authorities and stakeholders.",
       "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-895dd547ed0b",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "5 things you should know about how climate policy can save you money",
-      "description": "Cutting energy waste, making smarter everyday choices and preparing for extreme weather can help protect household budgets.",
-      "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
       "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
@@ -491,21 +480,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-17T02:20:58.554Z",
+      "updatedAt": "2026-12-17T10:56:04.432Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 4,
-      "updatedAt": "2026-12-17T02:20:58.555Z",
+      "count": 3,
+      "updatedAt": "2026-12-17T10:56:04.433Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-17T02:20:58.555Z",
+      "updatedAt": "2026-12-17T10:56:04.433Z",
       "failedFeeds": []
     }
   }
