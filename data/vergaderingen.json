@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:11:09.037Z",
+  "updatedAt": "2026-12-17T02:21:00.279Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -273,21 +273,34 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
       "language": "nl"
+    },
+    {
+      "id": "nl-338a53a99aa9",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
+      "startAt": "2027-03-24T10:00:00+01:00",
+      "endAt": "2027-03-24T10:45:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Procedurevergadering",
+      "description": "vaste commissie voor Klimaat en Groene Groei",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07982",
+      "language": "nl"
     }
   ],
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 19,
-      "updatedAt": "2026-12-16T22:11:09.037Z",
+      "count": 20,
+      "updatedAt": "2026-12-17T02:21:00.279Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-16T22:11:09.037Z",
+      "updatedAt": "2026-12-17T02:21:00.279Z",
       "error": null
     }
   }
