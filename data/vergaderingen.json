@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:54:11.469Z",
+  "updatedAt": "2026-12-17T22:00:23.021Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -33,7 +33,7 @@
       "sourceLabel": "Tweede Kamer",
       "title": "Debat over energiearmoede",
       "startAt": "2026-12-17T15:00:00+01:00",
-      "endAt": "2026-12-17T19:15:00+01:00",
+      "endAt": "2026-12-17T20:58:00+01:00",
       "location": "Tweede Kamer, Den Haag",
       "type": "Plenair debat (debat)",
       "description": "TK",
@@ -319,14 +319,14 @@
       "label": "Tweede Kamer",
       "status": "ok",
       "count": 22,
-      "updatedAt": "2026-12-17T17:54:11.469Z",
+      "updatedAt": "2026-12-17T22:00:23.021Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-17T17:54:11.469Z",
+      "updatedAt": "2026-12-17T22:00:23.021Z",
       "error": null
     }
   }
