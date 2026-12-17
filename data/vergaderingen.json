@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:56:05.357Z",
+  "updatedAt": "2026-12-17T17:54:11.469Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -223,6 +223,19 @@
       "language": "nl"
     },
     {
+      "id": "nl-5040d17c5eb3",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Klimaat en voedsel",
+      "startAt": "2027-02-11T14:00:00+01:00",
+      "endAt": "2027-02-11T18:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Commissiedebat",
+      "description": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08820",
+      "language": "nl"
+    },
+    {
       "id": "nl-cae2481888cb",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -246,6 +259,32 @@
       "type": "Procedurevergadering",
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07979",
+      "language": "nl"
+    },
+    {
+      "id": "nl-d38aa71d3e19",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Klimaatbewuster doorbouwen met Routekaart wlc-gwp (whole-life-cycle global-warming-potential)",
+      "startAt": "2027-02-18T10:00:00+01:00",
+      "endAt": "2027-02-18T11:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Technische briefing",
+      "description": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09664",
+      "language": "nl"
+    },
+    {
+      "id": "nl-378ef92432db",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Klimaatbeleid gebouwde omgeving",
+      "startAt": "2027-03-04T13:00:00+01:00",
+      "endAt": "2027-03-04T16:30:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Commissiedebat",
+      "description": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08114",
       "language": "nl"
     },
     {
@@ -273,34 +312,21 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
       "language": "nl"
-    },
-    {
-      "id": "nl-338a53a99aa9",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Procedurevergadering commissie Klimaat en Groene Groei",
-      "startAt": "2027-03-24T10:00:00+01:00",
-      "endAt": "2027-03-24T10:45:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Procedurevergadering",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07982",
-      "language": "nl"
     }
   ],
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
       "status": "ok",
-      "count": 20,
-      "updatedAt": "2026-12-17T10:56:05.356Z",
+      "count": 22,
+      "updatedAt": "2026-12-17T17:54:11.469Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-17T10:56:05.357Z",
+      "updatedAt": "2026-12-17T17:54:11.469Z",
       "error": null
     }
   }
