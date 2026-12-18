@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:59:09.753Z",
+  "updatedAt": "2026-12-18T20:29:54.429Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -28,16 +28,16 @@
       "language": "en"
     },
     {
-      "id": "nl-884c45555b6b",
+      "id": "nl-865fed45a507",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
-      "title": "Wijziging van de Wet milieubeheer en de Wet op de economische delicten in verband met een jaarverplichting voor het vervangen van het waterstofgebruik door exploitanten van industriële installaties in de industrie door het gebruik van hernieuwbare brandstoffen van niet-biologische oorsprong ter ondersteuning van het behalen van het doel in de richtlijn (EU) 2018/2001 van het Europees Parlement en de Raad van 11 december 2018 ter bevordering van het gebruik van energie uit hernieuwbare bronnen (PbEU 2018, L 328) ter bevordering van het verbruik van hernieuwbare brandstoffen van niet-biologische oorsprong in de industrie (Wet jaarverplichting hernieuwbare brandstoffen van niet-biologische oorsprong in de industrie) (36936)",
-      "startAt": "2027-01-11T00:00:00+01:00",
-      "endAt": "2027-01-11T00:00:00+01:00",
+      "title": "Tweeminutendebat Arbeidsmarktbeleid- Duurzame inzetbaarheid (CD 19/11)",
+      "startAt": "2027-01-12T19:30:00+01:00",
+      "endAt": "2027-01-12T19:50:00+01:00",
       "location": "Tweede Kamer, Den Haag",
-      "type": "Plenair debat (wetgeving)",
+      "type": "Plenair debat (tweeminutendebat)",
       "description": "TK",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A06382",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08687",
       "language": "nl"
     },
     {
@@ -51,6 +51,19 @@
       "type": "Commissiedebat",
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09409",
+      "language": "nl"
+    },
+    {
+      "id": "nl-884c45555b6b",
+      "source": "nl",
+      "sourceLabel": "Tweede Kamer",
+      "title": "Wijziging van de Wet milieubeheer en de Wet op de economische delicten in verband met een jaarverplichting voor het vervangen van het waterstofgebruik door exploitanten van industriële installaties in de industrie door het gebruik van hernieuwbare brandstoffen van niet-biologische oorsprong ter ondersteuning van het behalen van het doel in de richtlijn (EU) 2018/2001 van het Europees Parlement en de Raad van 11 december 2018 ter bevordering van het gebruik van energie uit hernieuwbare bronnen (PbEU 2018, L 328) ter bevordering van het verbruik van hernieuwbare brandstoffen van niet-biologische oorsprong in de industrie (Wet jaarverplichting hernieuwbare brandstoffen van niet-biologische oorsprong in de industrie) (36936)",
+      "startAt": "2027-01-18T00:00:00+01:00",
+      "endAt": "2027-01-18T00:00:00+01:00",
+      "location": "Tweede Kamer, Den Haag",
+      "type": "Plenair debat (wetgeving)",
+      "description": "TK",
+      "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A06382",
       "language": "nl"
     },
     {
@@ -249,19 +262,6 @@
       "language": "nl"
     },
     {
-      "id": "nl-d38aa71d3e19",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Klimaatbewuster doorbouwen met Routekaart wlc-gwp (whole-life-cycle global-warming-potential)",
-      "startAt": "2027-02-18T10:00:00+01:00",
-      "endAt": "2027-02-18T11:00:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Technische briefing",
-      "description": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09664",
-      "language": "nl"
-    },
-    {
       "id": "nl-378ef92432db",
       "source": "nl",
       "sourceLabel": "Tweede Kamer",
@@ -286,34 +286,21 @@
       "description": "vaste commissie voor Klimaat en Groene Groei",
       "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07981",
       "language": "nl"
-    },
-    {
-      "id": "nl-d34b94b08480",
-      "source": "nl",
-      "sourceLabel": "Tweede Kamer",
-      "title": "Energieraad (formeel)",
-      "startAt": "2027-03-10T13:00:00+01:00",
-      "endAt": "2027-03-10T16:00:00+01:00",
-      "location": "Tweede Kamer, Den Haag",
-      "type": "Commissiedebat",
-      "description": "vaste commissie voor Klimaat en Groene Groei",
-      "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09048",
-      "language": "nl"
     }
   ],
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
-      "status": "fallback",
-      "count": 21,
-      "updatedAt": "2026-12-18T14:59:09.753Z",
-      "error": "The operation was aborted due to timeout"
+      "status": "ok",
+      "count": 20,
+      "updatedAt": "2026-12-18T20:29:54.429Z",
+      "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-18T14:59:09.753Z",
+      "updatedAt": "2026-12-18T20:29:54.429Z",
       "error": null
     }
   }
