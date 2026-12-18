@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:10:09.146Z",
+  "updatedAt": "2026-12-18T14:59:09.753Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -304,16 +304,16 @@
   "sources": {
     "nl": {
       "label": "Tweede Kamer",
-      "status": "ok",
+      "status": "fallback",
       "count": 21,
-      "updatedAt": "2026-12-18T08:10:09.146Z",
-      "error": null
+      "updatedAt": "2026-12-18T14:59:09.753Z",
+      "error": "The operation was aborted due to timeout"
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-18T08:10:09.146Z",
+      "updatedAt": "2026-12-18T14:59:09.753Z",
       "error": null
     }
   }
