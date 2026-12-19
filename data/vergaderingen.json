@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:29:54.429Z",
+  "updatedAt": "2026-12-19T01:15:05.694Z",
   "items": [
     {
       "id": "eu-b98ad71654f7",
@@ -293,14 +293,14 @@
       "label": "Tweede Kamer",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-18T20:29:54.429Z",
+      "updatedAt": "2026-12-19T01:15:05.693Z",
       "error": null
     },
     "eu": {
       "label": "Europese Commissie",
       "status": "fallback",
       "count": 2,
-      "updatedAt": "2026-12-18T20:29:54.429Z",
+      "updatedAt": "2026-12-19T01:15:05.694Z",
       "error": null
     }
   }
