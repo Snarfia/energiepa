@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:32:33.706Z",
+  "updatedAt": "2026-12-21T01:13:53.704Z",
   "items": [
     {
       "id": "acm-88a4d19b9692",
@@ -491,21 +491,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-20T21:32:33.706Z",
+      "updatedAt": "2026-12-21T01:13:53.703Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 4,
-      "updatedAt": "2026-12-20T21:32:33.706Z",
+      "updatedAt": "2026-12-21T01:13:53.704Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-20T21:32:33.706Z",
+      "updatedAt": "2026-12-21T01:13:53.704Z",
       "failedFeeds": []
     }
   }
