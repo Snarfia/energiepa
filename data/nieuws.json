@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-21T08:49:54.859Z",
+  "updatedAt": "2026-12-21T19:48:17.619Z",
   "items": [
+    {
+      "id": "acm-c877a09a4dd9",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Nieuw besluit over te hoge warmtetarieven voor bewoners De Sniep",
+      "description": "De ACM heeft een nieuw besluit genomen over tarieven van Eneco tussen 2014 en 2016 bij een deel van klanten in de wijk De Sniep (Diemen).",
+      "url": "https://www.acm.nl/nl/publicaties/nieuw-besluit-over-te-hoge-warmtetarieven-voor-bewoners-de-sniep",
+      "publishedAt": "2026-12-21T13:55:16.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-f4460a3cb6cd",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Eurostat: 26.6% of the EU’s used energy in 2025 from renewables",
+      "description": "In 2025, 26.6% of gross final energy consumption in the EU came from renewable sources, up 1.4 percentage points (pp) compared with 2024. This share is 15.9 pp short of meeting the 2030 target (42.5%), which would require an annual average increase of 3.2 pp…",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261221-1",
+      "publishedAt": "2026-12-20T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-88a4d19b9692",
       "source": "acm",
@@ -86,6 +108,17 @@
       "title": "In focus: Save energy and money with the EU tyres label",
       "description": "Did you know that all tyres purchased in the EU must come with an EU energy label?",
       "url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-4cb9612dfb3d",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Eurostat: EU primary energy consumption increased by 1% in 2025",
+      "description": "In 2025, primary energy consumption in the EU reached 1 213 million tonnes of oil equivalent (Mtoe), a 0.9% increase compared with 2024. Data show that in 2025, the EU moved slightly further away from the 2030 target of 992.5 Mtoe, with the gap widening to…",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261216-1",
       "publishedAt": "2026-12-15T23:00:00.000Z",
       "language": "en"
     },
@@ -274,28 +307,6 @@
       "description": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
       "url": "https://www.eib.org/en/press/news/news-eib-backs-subsidy-free-zeevonk-phase-1-offshore-wind-project-in-the-netherlands-with-eur210-million-financing",
       "publishedAt": "2026-12-03T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-a6baae3b029c",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
-      "description": "The European Commission welcomes the provisional political agreement reached by the European Parliament and the Council of the EU on a revised framework for cross-border energy infrastructure planning and development under the EU regulation on Trans-European…",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-c76ede61f67c",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Commission sets out EU path to develop fusion energy",
-      "description": "The European Commission presented today the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
       "language": "en"
     },
     {
@@ -491,21 +502,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-21T08:49:54.858Z",
+      "updatedAt": "2026-12-21T19:48:17.619Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 4,
-      "updatedAt": "2026-12-21T08:49:54.859Z",
+      "count": 5,
+      "updatedAt": "2026-12-21T19:48:17.619Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-21T08:49:54.859Z",
+      "updatedAt": "2026-12-21T19:48:17.619Z",
       "failedFeeds": []
     }
   }
