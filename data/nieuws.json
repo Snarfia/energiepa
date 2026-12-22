@@ -1,15 +1,92 @@
 {
-  "updatedAt": "2026-12-22T08:50:17.748Z",
+  "updatedAt": "2026-12-22T17:31:50.406Z",
   "items": [
     {
-      "id": "acm-89023edafdc4",
+      "id": "acm-e1e2adefeb82",
       "source": "acm",
       "sourceLabel": "ACM",
       "feed": "ACM · energie",
-      "title": "Aanvragen bekwaamheidstoets warmte vanaf 1 januari 2027 mogelijk",
-      "description": "De ACM publiceert formulieren voor de aanvraag van de bekwaamheidstoets onder de Wet collectieve warmte.",
-      "url": "https://www.acm.nl/nl/publicaties/aanvragen-bekwaamheidstoets-warmte-vanaf-1-januari-2027-mogelijk",
-      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "title": "Tariefbesluit productieprijs elektriciteit 2027 Bonaire ContourGlobal",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale prijs voor de productie van elektriciteit voor 2027 voor ContourGlobal Bonaire B.V. (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-productieprijs-elektriciteit-2027-bonaire-contourglobal",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-edac6398b437",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit distributietarieven elektriciteit 2027 Saba SEC",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale tarieven voor distributie van elektriciteit voor 2027 voor Saba Electric Company N.V. (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-distributietarieven-elektriciteit-2027-saba-sec",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-ad553e9b6e4c",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit productieprijs elektriciteit 2027 Saba SEC",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale prijs voor de productie van elektriciteit voor 2027 voor Saba Electric Company N.V. (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-productieprijs-elektriciteit-2027-saba-sec",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-687353088033",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit productieprijs elektriciteit 2027 Sint Eustatius STUCO",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale prijs voor de productie van elektriciteit voor 2027 voor St. Eustatius Utility Company N.V. (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-productieprijs-elektriciteit-2027-sint-eustatius-stuco",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-5b72acb8ee4e",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit distributietarieven elektriciteit 2027 Sint Eustatius STUCO",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale tarieven voor de distributie van elektriciteit 2027 voor St. Eustatius Utility Company N.V. (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-distributietarieven-elektriciteit-2027-sint-eustatius-stuco",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-c8ab4840a207",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit productieprijs elektriciteit 2027 Bonaire WEB",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale prijs voor de productie van elektriciteit voor 2027 voor Water- en Energiebedrijf Bonaire N.V (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-productieprijs-elektriciteit-2027-bonaire-web",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-02367a2531d8",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit productieprijs drinkwater 2027 Bonaire WEB",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale prijs voor de productie van drinkwater 2027 voor Water- en Energiebedrijf Bonaire N.V (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-productieprijs-drinkwater-2027-bonaire-web",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "acm-19baa93bfdda",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Tariefbesluit distributietarieven elektriciteit 2027 Bonaire WEB",
+      "description": "De ACM publiceert haar tariefbesluit inzake de maximale tarieven voor de distributie van elektriciteit 2027 voor Water- en Energiebedrijf Bonaire N.V (Caribisch Nederland).",
+      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-distributietarieven-elektriciteit-2027-bonaire-web",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
       "language": "nl"
     },
     {
@@ -24,17 +101,6 @@
       "language": "en"
     },
     {
-      "id": "acm-c877a09a4dd9",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Nieuw besluit over te hoge warmtetarieven voor bewoners De Sniep",
-      "description": "De ACM heeft een nieuw besluit genomen over tarieven van Eneco tussen 2014 en 2016 bij een deel van klanten in de wijk De Sniep (Diemen).",
-      "url": "https://www.acm.nl/nl/publicaties/nieuw-besluit-over-te-hoge-warmtetarieven-voor-bewoners-de-sniep",
-      "publishedAt": "2026-12-21T13:55:16.000Z",
-      "language": "nl"
-    },
-    {
       "id": "eu-f4460a3cb6cd",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -44,17 +110,6 @@
       "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261221-1",
       "publishedAt": "2026-12-20T23:00:00.000Z",
       "language": "en"
-    },
-    {
-      "id": "acm-88a4d19b9692",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "ACM publiceert paper tariefregulering waterstofnetwerk in 2027",
-      "description": "De ACM wacht met de publicatie op een voorstel van EZK over de financiering om de kosten over een lagere periode te kunnen spreiden (amortisatie).",
-      "url": "https://www.acm.nl/nl/publicaties/acm-publiceert-paper-tariefregulering-waterstofnetwerk-2027",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "language": "nl"
     },
     {
       "id": "eu-1665a5dcab15",
@@ -88,17 +143,6 @@
       "url": "https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en",
       "publishedAt": "2026-12-16T23:00:00.000Z",
       "language": "en"
-    },
-    {
-      "id": "acm-160d3b16e0f2",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "ACM: supermarktprijzen in Nederland sterker gestegen dan in buurlanden door hogere kosten, concurrentie op A-merken blijft achter",
-      "description": "Supermarktprijzen in Nederland zijn tussen 2021-2025 sterker gestegen dan in Duitsland, België en Frankrijk. Dit komt door hogere belastingen, sterker gestegen loon- en energiekosten en de inkooppositie van supermarkten. Tegelijkertijd zijn de marges van…",
-      "url": "https://www.acm.nl/nl/publicaties/acm-supermarktprijzen-nederland-sterker-gestegen-dan-buurlanden-door-hogere-kosten-concurrentie-op-merken-blijft-achter",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "language": "nl"
     },
     {
       "id": "eu-f2b0f8a154c6",
@@ -176,17 +220,6 @@
       "url": "https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en",
       "publishedAt": "2026-12-15T23:00:00.000Z",
       "language": "en"
-    },
-    {
-      "id": "acm-1fc00e0bc35b",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Verslag tweede klankbordgroep kostengebaseerde tariefregulering warmte",
-      "description": "Verslag van de tweede klankbordgroep kostengebaseerde tariefregulering warmte. Onderwerp was de manier waarop activa en afschrijvingen vorm kunnen krijgen in de methode.",
-      "url": "https://www.acm.nl/nl/publicaties/verslag-tweede-klankbordgroep-kostengebaseerde-tariefregulering-warmte",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "language": "nl"
     },
     {
       "id": "eu-2b68bff3fdf3",
@@ -502,21 +535,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-22T08:50:17.748Z",
+      "updatedAt": "2026-12-22T17:31:50.405Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 5,
-      "updatedAt": "2026-12-22T08:50:17.748Z",
+      "count": 8,
+      "updatedAt": "2026-12-22T17:31:50.406Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-22T08:50:17.748Z",
+      "updatedAt": "2026-12-22T17:31:50.406Z",
       "failedFeeds": []
     }
   }
