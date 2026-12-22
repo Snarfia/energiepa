@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-22T02:07:01.465Z",
+  "updatedAt": "2026-12-22T08:50:17.748Z",
   "items": [
+    {
+      "id": "acm-89023edafdc4",
+      "source": "acm",
+      "sourceLabel": "ACM",
+      "feed": "ACM · energie",
+      "title": "Aanvragen bekwaamheidstoets warmte vanaf 1 januari 2027 mogelijk",
+      "description": "De ACM publiceert formulieren voor de aanvraag van de bekwaamheidstoets onder de Wet collectieve warmte.",
+      "url": "https://www.acm.nl/nl/publicaties/aanvragen-bekwaamheidstoets-warmte-vanaf-1-januari-2027-mogelijk",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "language": "nl"
+    },
+    {
+      "id": "eu-0392010513c9",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Hydrogen delegated regulations: Commission launches call for feedback on revised rules",
+      "description": "The European Commission has published 2 draft delegated regulations on renewable and low-carbon hydrogen and launched a 6-week call for feedback which runs through the Christmas break.",
+      "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-c877a09a4dd9",
       "source": "acm",
@@ -167,17 +189,6 @@
       "language": "nl"
     },
     {
-      "id": "acm-b85cf59ebdd2",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Na onderzoek ACM stopt energieleverancier Innova Energie met extra terugleverkosten voor huishoudens met oude meter",
-      "description": "Energieleverancier Innova Energie stopt met het in rekening brengen van extra vaste terugleverkosten voor klanten die een oude analoge stroommeter hebben.",
-      "url": "https://www.acm.nl/nl/publicaties/na-onderzoek-acm-stopt-energieleverancier-innova-energie-met-extra-terugleverkosten-voor-huishoudens-met-oude-meter",
-      "publishedAt": "2026-12-15T11:15:00.000Z",
-      "language": "nl"
-    },
-    {
       "id": "eu-2b68bff3fdf3",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -296,17 +307,6 @@
       "description": "Today, the European Commission has opened five new calls for proposals under the Innovation Fund, with a total budget of €5.2 billion in EU Emissions Trading System (EU ETS) revenues.",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
       "publishedAt": "2026-12-07T23:00:00.000Z",
-      "language": "en"
-    },
-    {
-      "id": "eu-e1efff1c8dc5",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
-      "description": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
-      "url": "https://www.eib.org/en/press/news/news-eib-backs-subsidy-free-zeevonk-phase-1-offshore-wind-project-in-the-netherlands-with-eur210-million-financing",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
       "language": "en"
     },
     {
@@ -502,21 +502,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-22T02:07:01.465Z",
+      "updatedAt": "2026-12-22T08:50:17.748Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 5,
-      "updatedAt": "2026-12-22T02:07:01.465Z",
+      "updatedAt": "2026-12-22T08:50:17.748Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-22T02:07:01.465Z",
+      "updatedAt": "2026-12-22T08:50:17.748Z",
       "failedFeeds": []
     }
   }
