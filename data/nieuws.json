@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T05:55:47.449Z",
+  "updatedAt": "2026-12-23T13:41:42.519Z",
   "items": [
+    {
+      "id": "eu-2d21d86d1311",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Eurostat: Renewables supplied 51% of EU’s electricity in Q3 2026",
+      "description": "In the third quarter of 2026, 50.7% of the electricity generated in the EU came from renewable energy sources, a rise of 1.1 percentage points from 49.6% in the same period of 2025.",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261223-3",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "language": "en"
+    },
     {
       "id": "acm-e1e2adefeb82",
       "source": "acm",
@@ -75,17 +86,6 @@
       "title": "Tariefbesluit productieprijs drinkwater 2027 Bonaire WEB",
       "description": "De ACM publiceert haar tariefbesluit inzake de maximale prijs voor de productie van drinkwater 2027 voor Water- en Energiebedrijf Bonaire N.V (Caribisch Nederland).",
       "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-productieprijs-drinkwater-2027-bonaire-web",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "language": "nl"
-    },
-    {
-      "id": "acm-19baa93bfdda",
-      "source": "acm",
-      "sourceLabel": "ACM",
-      "feed": "ACM · energie",
-      "title": "Tariefbesluit distributietarieven elektriciteit 2027 Bonaire WEB",
-      "description": "De ACM publiceert haar tariefbesluit inzake de maximale tarieven voor de distributie van elektriciteit 2027 voor Water- en Energiebedrijf Bonaire N.V (Caribisch Nederland).",
-      "url": "https://www.acm.nl/nl/publicaties/tariefbesluit-distributietarieven-elektriciteit-2027-bonaire-web",
       "publishedAt": "2026-12-22T11:00:00.000Z",
       "language": "nl"
     },
@@ -332,17 +332,6 @@
       "language": "nl"
     },
     {
-      "id": "eu-268100da3ac4",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · klimaat",
-      "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
-      "description": "Today, the European Commission has opened five new calls for proposals under the Innovation Fund, with a total budget of €5.2 billion in EU Emissions Trading System (EU ETS) revenues.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668",
-      "publishedAt": "2026-12-07T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "rijksoverheid-c43683400798",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -535,21 +524,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-23T05:55:47.448Z",
+      "updatedAt": "2026-12-23T13:41:42.518Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
-      "count": 8,
-      "updatedAt": "2026-12-23T05:55:47.448Z",
+      "count": 7,
+      "updatedAt": "2026-12-23T13:41:42.519Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-23T05:55:47.449Z",
+      "updatedAt": "2026-12-23T13:41:42.519Z",
       "failedFeeds": []
     }
   }
