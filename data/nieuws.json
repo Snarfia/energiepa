@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:11:54.051Z",
+  "updatedAt": "2026-12-25T05:55:06.599Z",
   "items": [
     {
       "id": "eu-2d21d86d1311",
@@ -112,17 +112,6 @@
       "language": "en"
     },
     {
-      "id": "eu-1665a5dcab15",
-      "source": "eu",
-      "sourceLabel": "EU Commissie",
-      "feed": "Europese Commissie · energie",
-      "title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
-      "description": "Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
-      "publishedAt": "2026-12-16T23:00:00.000Z",
-      "language": "en"
-    },
-    {
       "id": "eu-727b022f19fa",
       "source": "eu",
       "sourceLabel": "EU Commissie",
@@ -130,6 +119,17 @@
       "title": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
       "description": "The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels.",
       "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "language": "en"
+    },
+    {
+      "id": "eu-1665a5dcab15",
+      "source": "eu",
+      "sourceLabel": "EU Commissie",
+      "feed": "Europese Commissie · energie",
+      "title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+      "description": "Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
       "publishedAt": "2026-12-16T23:00:00.000Z",
       "language": "en"
     },
@@ -524,21 +524,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-25T00:11:54.051Z",
+      "updatedAt": "2026-12-25T05:55:06.598Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 7,
-      "updatedAt": "2026-12-25T00:11:54.051Z",
+      "updatedAt": "2026-12-25T05:55:06.599Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-25T00:11:54.051Z",
+      "updatedAt": "2026-12-25T05:55:06.599Z",
       "failedFeeds": []
     }
   }
