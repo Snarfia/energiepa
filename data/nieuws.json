@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:17:59.575Z",
+  "updatedAt": "2026-12-28T18:58:23.564Z",
   "items": [
     {
       "id": "eu-2d21d86d1311",
@@ -387,6 +387,17 @@
       "language": "nl"
     },
     {
+      "id": "rijksoverheid-28bec54c00dc",
+      "source": "rijksoverheid",
+      "sourceLabel": "Rijksoverheid",
+      "feed": "Rijksoverheid · klimaatverandering",
+      "title": "Nederland investeert fors in bescherming tropische bossen",
+      "description": "Het kabinet wil over een periode van 10 jaar maximaal $ 500 miljoen uittrekken voor een innovatief internationaal initiatief om tropische bossen te beschermen. De kapitaalbijdrage is bestemd voor de Tropical Forest Forever Facility (TFFF), een...",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/10/26/nederland-investeert-fors-in-bescherming-tropische-bossen",
+      "publishedAt": "2026-10-26T08:30:00.000Z",
+      "language": "nl"
+    },
+    {
       "id": "rijksoverheid-8075e181356f",
       "source": "rijksoverheid",
       "sourceLabel": "Rijksoverheid",
@@ -506,17 +517,6 @@
       "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/19/kabinet-volgende-stap-in-onderzoek-naar-locaties-nieuwe-grote-kerncentrales-versterking-van-innovatie-voor-inzet-van-nieuwe-technologieen",
       "publishedAt": "2026-06-19T15:00:00.000Z",
       "language": "nl"
-    },
-    {
-      "id": "rijksoverheid-1aa74f46bbf8",
-      "source": "rijksoverheid",
-      "sourceLabel": "Rijksoverheid",
-      "feed": "Rijksoverheid · duurzame energie",
-      "title": "Kabinet neemt maatregelen om stroomtekorten in de toekomst te voorkomen",
-      "description": "Om ervoor te zorgen dat er ook op de langere termijn voldoende elektriciteit is, kiest het kabinet voor de invoering van een zogenaamd marktbreed capaciteitsmechanisme. Dit is een verzekeringsmaatregel die de risico's op prijspieken en uitval van...",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/19/kabinet-neemt-maatregelen-om-stroomtekorten-in-de-toekomst-te-voorkomen",
-      "publishedAt": "2026-06-19T12:02:00.000Z",
-      "language": "nl"
     }
   ],
   "sources": {
@@ -524,21 +524,21 @@
       "label": "Rijksoverheid",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-28T06:17:59.574Z",
+      "updatedAt": "2026-12-28T18:58:23.564Z",
       "failedFeeds": []
     },
     "acm": {
       "label": "ACM",
       "status": "ok",
       "count": 7,
-      "updatedAt": "2026-12-28T06:17:59.575Z",
+      "updatedAt": "2026-12-28T18:58:23.564Z",
       "failedFeeds": []
     },
     "eu": {
       "label": "EU Commissie",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-28T06:17:59.575Z",
+      "updatedAt": "2026-12-28T18:58:23.564Z",
       "failedFeeds": []
     }
   }
